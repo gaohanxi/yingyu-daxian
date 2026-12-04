@@ -1,0 +1,372 @@
+{
+ "S1": {
+  "lines": [
+   {
+    "i": 0,
+    "src": "audio/art/S1_0.mp3"
+   },
+   {
+    "i": 1,
+    "src": "audio/art/S1_1.mp3"
+   },
+   {
+    "i": 2,
+    "src": "audio/art/S1_2.mp3"
+   },
+   {
+    "i": 3,
+    "src": "audio/art/S1_3.mp3"
+   },
+   {
+    "i": 4,
+    "src": "audio/art/S1_4.mp3"
+   },
+   {
+    "i": 5,
+    "src": "audio/art/S1_5.mp3"
+   },
+   {
+    "i": 6,
+    "src": "audio/art/S1_6.mp3"
+   },
+   {
+    "i": 7,
+    "src": "audio/art/S1_7.mp3"
+   }
+  ],
+  "full": "audio/art/S1_full.mp3"
+ },
+ "S2": {
+  "lines": [
+   {
+    "i": 0,
+    "src": "audio/art/S2_0.mp3"
+   },
+   {
+    "i": 1,
+    "src": "audio/art/S2_1.mp3"
+   },
+   {
+    "i": 2,
+    "src": "audio/art/S2_2.mp3"
+   },
+   {
+    "i": 3,
+    "src": "audio/art/S2_3.mp3"
+   },
+   {
+    "i": 4,
+    "src": "audio/art/S2_4.mp3"
+   },
+   {
+    "i": 5,
+    "src": "audio/art/S2_5.mp3"
+   },
+   {
+    "i": 6,
+    "src": "audio/art/S2_6.mp3"
+   },
+   {
+    "i": 7,
+    "src": "audio/art/S2_7.mp3"
+   }
+  ],
+  "full": "audio/art/S2_full.mp3"
+ },
+ "S3": {
+  "lines": [
+   {
+    "i": 0,
+    "src": "audio/art/S3_0.mp3"
+   },
+   {
+    "i": 1,
+    "src": "audio/art/S3_1.mp3"
+   },
+   {
+    "i": 2,
+    "src": "audio/art/S3_2.mp3"
+   },
+   {
+    "i": 3,
+    "src": "audio/art/S3_3.mp3"
+   },
+   {
+    "i": 4,
+    "src": "audio/art/S3_4.mp3"
+   },
+   {
+    "i": 5,
+    "src": "audio/art/S3_5.mp3"
+   },
+   {
+    "i": 6,
+    "src": "audio/art/S3_6.mp3"
+   },
+   {
+    "i": 7,
+    "src": "audio/art/S3_7.mp3"
+   }
+  ],
+  "full": "audio/art/S3_full.mp3"
+ },
+ "U1": {
+  "lines": [
+   {
+    "i": 0,
+    "src": "audio/art/U1_0.mp3"
+   },
+   {
+    "i": 1,
+    "src": "audio/art/U1_1.mp3"
+   },
+   {
+    "i": 2,
+    "src": "audio/art/U1_2.mp3"
+   },
+   {
+    "i": 3,
+    "src": "audio/art/U1_3.mp3"
+   },
+   {
+    "i": 4,
+    "src": "audio/art/U1_4.mp3"
+   },
+   {
+    "i": 5,
+    "src": "audio/art/U1_5.mp3"
+   },
+   {
+    "i": 6,
+    "src": "audio/art/U1_6.mp3"
+   },
+   {
+    "i": 7,
+    "src": "audio/art/U1_7.mp3"
+   }
+  ],
+  "full": "audio/art/U1_full.mp3"
+ },
+ "U2": {
+  "lines": [
+   {
+    "i": 0,
+    "src": "audio/art/U2_0.mp3"
+   },
+   {
+    "i": 1,
+    "src": "audio/art/U2_1.mp3"
+   },
+   {
+    "i": 2,
+    "src": "audio/art/U2_2.mp3"
+   },
+   {
+    "i": 3,
+    "src": "audio/art/U2_3.mp3"
+   },
+   {
+    "i": 4,
+    "src": "audio/art/U2_4.mp3"
+   },
+   {
+    "i": 5,
+    "src": "audio/art/U2_5.mp3"
+   },
+   {
+    "i": 6,
+    "src": "audio/art/U2_6.mp3"
+   },
+   {
+    "i": 7,
+    "src": "audio/art/U2_7.mp3"
+   }
+  ],
+  "full": "audio/art/U2_full.mp3"
+ },
+ "U3": {
+  "lines": [
+   {
+    "i": 0,
+    "src": "audio/art/U3_0.mp3"
+   },
+   {
+    "i": 1,
+    "src": "audio/art/U3_1.mp3"
+   },
+   {
+    "i": 2,
+    "src": "audio/art/U3_2.mp3"
+   },
+   {
+    "i": 3,
+    "src": "audio/art/U3_3.mp3"
+   },
+   {
+    "i": 4,
+    "src": "audio/art/U3_4.mp3"
+   },
+   {
+    "i": 5,
+    "src": "audio/art/U3_5.mp3"
+   },
+   {
+    "i": 6,
+    "src": "audio/art/U3_6.mp3"
+   },
+   {
+    "i": 7,
+    "src": "audio/art/U3_7.mp3"
+   }
+  ],
+  "full": "audio/art/U3_full.mp3"
+ },
+ "U4": {
+  "lines": [
+   {
+    "i": 0,
+    "src": "audio/art/U4_0.mp3"
+   },
+   {
+    "i": 1,
+    "src": "audio/art/U4_1.mp3"
+   },
+   {
+    "i": 2,
+    "src": "audio/art/U4_2.mp3"
+   },
+   {
+    "i": 3,
+    "src": "audio/art/U4_3.mp3"
+   },
+   {
+    "i": 4,
+    "src": "audio/art/U4_4.mp3"
+   },
+   {
+    "i": 5,
+    "src": "audio/art/U4_5.mp3"
+   },
+   {
+    "i": 6,
+    "src": "audio/art/U4_6.mp3"
+   },
+   {
+    "i": 7,
+    "src": "audio/art/U4_7.mp3"
+   }
+  ],
+  "full": "audio/art/U4_full.mp3"
+ },
+ "U5": {
+  "lines": [
+   {
+    "i": 0,
+    "src": "audio/art/U5_0.mp3"
+   },
+   {
+    "i": 1,
+    "src": "audio/art/U5_1.mp3"
+   },
+   {
+    "i": 2,
+    "src": "audio/art/U5_2.mp3"
+   },
+   {
+    "i": 3,
+    "src": "audio/art/U5_3.mp3"
+   },
+   {
+    "i": 4,
+    "src": "audio/art/U5_4.mp3"
+   },
+   {
+    "i": 5,
+    "src": "audio/art/U5_5.mp3"
+   },
+   {
+    "i": 6,
+    "src": "audio/art/U5_6.mp3"
+   },
+   {
+    "i": 7,
+    "src": "audio/art/U5_7.mp3"
+   }
+  ],
+  "full": "audio/art/U5_full.mp3"
+ },
+ "U6": {
+  "lines": [
+   {
+    "i": 0,
+    "src": "audio/art/U6_0.mp3"
+   },
+   {
+    "i": 1,
+    "src": "audio/art/U6_1.mp3"
+   },
+   {
+    "i": 2,
+    "src": "audio/art/U6_2.mp3"
+   },
+   {
+    "i": 3,
+    "src": "audio/art/U6_3.mp3"
+   },
+   {
+    "i": 4,
+    "src": "audio/art/U6_4.mp3"
+   },
+   {
+    "i": 5,
+    "src": "audio/art/U6_5.mp3"
+   },
+   {
+    "i": 6,
+    "src": "audio/art/U6_6.mp3"
+   },
+   {
+    "i": 7,
+    "src": "audio/art/U6_7.mp3"
+   }
+  ],
+  "full": "audio/art/U6_full.mp3"
+ },
+ "U7": {
+  "lines": [
+   {
+    "i": 0,
+    "src": "audio/art/U7_0.mp3"
+   },
+   {
+    "i": 1,
+    "src": "audio/art/U7_1.mp3"
+   },
+   {
+    "i": 2,
+    "src": "audio/art/U7_2.mp3"
+   },
+   {
+    "i": 3,
+    "src": "audio/art/U7_3.mp3"
+   },
+   {
+    "i": 4,
+    "src": "audio/art/U7_4.mp3"
+   },
+   {
+    "i": 5,
+    "src": "audio/art/U7_5.mp3"
+   },
+   {
+    "i": 6,
+    "src": "audio/art/U7_6.mp3"
+   },
+   {
+    "i": 7,
+    "src": "audio/art/U7_7.mp3"
+   }
+  ],
+  "full": "audio/art/U7_full.mp3"
+ }
+}

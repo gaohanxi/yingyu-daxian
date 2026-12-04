@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img">
+
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#fffaf3"/><stop offset="100%" stop-color="#ffeade"/>
+  </linearGradient></defs>
+  <rect width="640" height="400" rx="28" fill="url(#bg)"/>
+  <text x="320" y="48" font-size="34" text-anchor="middle" font-family="Verdana,Helvetica,sans-serif" fill="#332b3f" font-weight="bold">破擦音 · 堵住 + 摩擦</text>
+  <text x="320" y="86" font-size="19" text-anchor="middle" font-family="Verdana,Helvetica,sans-serif" fill="#7d6c5e">/tʃ dʒ/ 舌尖先顶上齿龈堵住，再慢慢放开摩擦出去</text>
+  <ellipse cx="320" cy="264" rx="201.6" ry="124.99199999999999" fill="#ffe3ca"/><path d="M 307 178 q 13 11 0 24 q -9 7 -20 2" fill="none" stroke="#f0c1a0" stroke-width="8" stroke-linecap="round"/><path d="M 236 260 Q 282.2 218.6 320 224 Q 357.8 218.6 404 260 Q 357.8 301.4 320 296 Q 282.2 301.4 236 260 Z" fill="#8c3243"/><path d="M 257.84000000000003 238.4 q 62.16 11.52 124.32 0 l 0 6.4799999999999995 q -62.16 11.52 -124.32 0 Z" fill="#fff" opacity=".96"/><ellipse cx="320" cy="281.6" rx="50.4" ry="14.4" fill="#ff7d95"/><path d="M 236 260 Q 282.2 218.6 320 224 Q 357.8 218.6 404 260" fill="none" stroke="#f0513d" stroke-width="10" stroke-linecap="round"/><path d="M 236 260 Q 282.2 301.4 320 296 Q 357.8 301.4 404 260" fill="none" stroke="#f0513d" stroke-width="10" stroke-linecap="round"/><path d="M232 224 q -8 -30 16 -44" stroke="#f0513d" stroke-width="7" fill="none" stroke-linecap="round"/><text x="320" y="378" font-size="20" text-anchor="middle" font-family="Verdana,Helvetica,sans-serif" fill="#7d6c5e">/tʃ dʒ tr dr ts dz/</text>
+</svg>

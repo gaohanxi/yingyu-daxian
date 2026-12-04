@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img">
+
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#fffaf3"/><stop offset="100%" stop-color="#ffeade"/>
+  </linearGradient></defs>
+  <rect width="640" height="400" rx="28" fill="url(#bg)"/>
+  <text x="320" y="48" font-size="34" text-anchor="middle" font-family="Verdana,Helvetica,sans-serif" fill="#332b3f" font-weight="bold">摩擦音 · 留一条缝</text>
+  <text x="320" y="86" font-size="19" text-anchor="middle" font-family="Verdana,Helvetica,sans-serif" fill="#7d6c5e">/f v/ 上齿咬下唇　/s z/ 舌尖抵下齿　/θ ð/ 舌尖伸在两齿间</text>
+  <ellipse cx="320" cy="262" rx="228" ry="141.35999999999999" fill="#ffe3ca"/><path d="M 307 187 q 13 11 0 24 q -9 7 -20 2" fill="none" stroke="#f0c1a0" stroke-width="8" stroke-linecap="round"/><path d="M 225 258 Q 277.25 229.25 320 233 Q 362.75 229.25 415 258 Q 362.75 286.75 320 283 Q 277.25 286.75 225 258 Z" fill="#8c3243"/><path d="M 249.7 243 q 70.3 8 140.6 0 l 0 4.5 q -70.3 8 -140.6 0 Z" fill="#fff" opacity=".96"/><ellipse cx="320" cy="271" rx="57" ry="10" fill="#ff7d95"/><path d="M 225 258 Q 277.25 229.25 320 233 Q 362.75 229.25 415 258" fill="none" stroke="#f0513d" stroke-width="10" stroke-linecap="round"/><path d="M 225 258 Q 277.25 286.75 320 283 Q 362.75 286.75 415 258" fill="none" stroke="#f0513d" stroke-width="10" stroke-linecap="round"/><path d="M318 316 q 0 28 26 36" stroke="#f0513d" stroke-width="7" fill="none" stroke-linecap="round" opacity=".85"/><text x="320" y="378" font-size="20" text-anchor="middle" font-family="Verdana,Helvetica,sans-serif" fill="#7d6c5e">缝越窄，声音越「嘶」</text>
+</svg>

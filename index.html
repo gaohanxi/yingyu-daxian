@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f9fe">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='26' fill='%237c5cff'/><text x='50' y='72' font-size='56' text-anchor='middle' fill='white' font-family='sans-serif'>A</text></svg>">
+<title>英语大冒险 · 全册单词 + 音标 + 读背</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="blob b1"></div>
+<div class="blob b2"></div>
+<div class="blob b3"></div>
+<canvas id="confetti"></canvas>
+<div class="toast" id="toast"></div>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <div class="mascot">🦊</div>
+      <div>
+        <h1>英语大冒险</h1>
+        <p id="subTitle">人教版（2024）七年级上册 · 全册</p>
+      </div>
+    </div>
+    <div class="daybadge" id="dayBadge">第 1 天</div>
+  </header>
+
+  <div class="levelbar">
+    <div class="lv">⭐ Lv.<span id="lvNum">1</span></div>
+    <div class="lvtrack"><i id="lvBar"></i></div>
+    <div class="lvtxt" id="lvTxt">0 / 100 XP</div>
+    <div class="combo" id="comboTag">🔥 连对 0</div>
+  </div>
+
+  <div class="speedbar">
+    <span class="spdlab">🔊 老师语速</span>
+    <div class="spdchips" id="speedChips">
+      <button class="spdchip" data-spd="slow">🐢 慢</button>
+      <button class="spdchip on" data-spd="normal">🚶 标准</button>
+      <button class="spdchip" data-spd="fast">🐇 快</button>
+    </div>
+  </div>
+  <div class="speedbar">
+    <span class="spdlab">🗣️ 口音</span>
+    <div class="spdchips" id="accentChips">
+      <button class="spdchip on" data-ac="gb">🇬🇧 英音</button>
+      <button class="spdchip" data-ac="us">🇺🇸 美音</button>
+    </div>
+  </div>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-tab="today"><span class="ico">🏠</span>今日</button>
+    <button class="tab" data-tab="phonics"><span class="ico">🔤</span>音标</button>
+    <button class="tab" data-tab="cards"><span class="ico">🎴</span>词块</button>
+    <button class="tab" data-tab="articles"><span class="ico">📖</span>读背</button>
+    <button class="tab" data-tab="dictation"><span class="ico">✍️</span>听写</button>
+    <button class="tab" data-tab="duel"><span class="ico">⚔️</span>擂台</button>
+    <button class="tab" data-tab="progress"><span class="ico">🏆</span>成就</button>
+  </nav>
+
+  <main>
+    <!-- ============ 今日 ============ -->
+    <section class="panel active" id="panel-today">
+      <div class="card hero">
+        <div class="hero-top">
+          <span class="pill" id="phasePill">音标阶段</span>
+          <span class="pill ghost" id="nextReviewPill">待复习 0 张</span>
+          <span class="pill fire" id="streakPill" style="display:none">🔥 连续 0 天</span>
+        </div>
+        <h2 id="todayTitle">正在加载…</h2>
+        <p class="muted" id="todaySub"></p>
+
+        <div class="ringrow">
+          <div class="ring">
+            <svg width="108" height="108" viewBox="0 0 108 108">
+              <circle cx="54" cy="54" r="46" fill="none" stroke="#eef1f8" stroke-width="11"></circle>
+              <circle id="ringArc" cx="54" cy="54" r="46" fill="none" stroke="url(#ringGrad)" stroke-width="11"
+                      stroke-linecap="round" stroke-dasharray="289" stroke-dashoffset="289"></circle>
+              <defs>
+                <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#ffd54a"></stop>
+                  <stop offset="55%" stop-color="#ff8a3d"></stop>
+                  <stop offset="100%" stop-color="#ff5d8f"></stop>
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="rtxt"><b id="ringPct">0%</b><span>今天</span></div>
+          </div>
+          <div class="ringside">
+            <div class="cheer" id="cheerTxt">今天还没开始，点下面的按钮出发 🚀</div>
+          </div>
+        </div>
+
+        <ul class="tasks" id="taskList"></ul>
+        <div class="row">
+          <button class="btn primary big" id="startBtn">🚀 出发！今天的 30 分钟</button>
+        </div>
+        <div class="row">
+          <button class="btn ghostline" id="markDoneBtn">今天收工 ✓</button>
+          <button class="btn ghostline" id="todayArtBtn">📖 今日读背</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>📊 今日战绩</h3>
+        <div class="stats" style="margin-top:12px">
+          <div class="stat"><b id="sToday">0</b><span>今日已学</span></div>
+          <div class="stat"><b id="sDue">0</b><span>待复习</span></div>
+          <div class="stat"><b id="sMastered">0</b><span>已掌握</span></div>
+          <div class="stat"><b id="sStreak">0</b><span>连续天数</span></div>
+        </div>
+        <p class="muted small">「已掌握」= 在不止一次复习中答对，已经进了长期记忆的词块。</p>
+      </div>
+
+      <div class="card">
+        <h3>⏰ 30 分钟怎么花</h3>
+        <ul class="timeline" style="margin-top:8px">
+          <li><span class="d">5 分</span><span>跟读课文 / 音标（听一句读一句）</span></li>
+          <li><span class="d">8 分</span><span>新词块 8 个（中 → 英，翻开验证）</span></li>
+          <li><span class="d">10 分</span><span>复习到期卡片（间隔重复，主动回忆）</span></li>
+          <li><span class="d">5 分</span><span>听写 5 个（只写单词，不写句子）</span></li>
+          <li><span class="d">2 分</span><span>用 3 个词各说一句英文（开口输出）</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 音标 ============ -->
+    <section class="panel" id="panel-phonics">
+      <div class="subnav" id="phSubnav">
+        <button class="subtab on" data-sub="mouth"><span class="ico">👄</span>口型</button>
+        <button class="subtab" data-sub="phonics"><span class="ico">🔤</span>拼读</button>
+        <button class="subtab" data-sub="family"><span class="ico">🧠</span>关联记忆</button>
+        <button class="subtab" data-sub="pron"><span class="ico">🎤</span>跟读</button>
+      </div>
+
+      <!-- 口型 -->
+      <div class="subpanel on" id="sub-mouth">
+        <div class="card">
+          <h2>48 个音标 · 照着口型练</h2>
+          <p class="muted small" style="margin-top:6px">
+            点任意单词听发音。不会读不要紧，先照着「口型提示」做动作，读三遍再点下一个。
+          </p>
+          <div class="row">
+            <button class="btn orange" id="speakAllIpa">▶ 挨个自动读一遍</button>
+            <button class="btn ghostline" id="stopSpeak">⏸ 停止</button>
+          </div>
+        </div>
+        <div id="ipaGroups"></div>
+        <div class="card">
+          <h3>👂 最小对立对 · 练耳朵</h3>
+          <p class="muted small" style="margin-top:6px">每组两个词只差一个音。点左边听一遍，再点右边，感受区别。</p>
+          <div class="pairgrid" id="pairGrid" style="margin-top:12px"></div>
+        </div>
+      </div>
+
+      <!-- 拼读 -->
+      <div class="subpanel" id="sub-phonics">
+        <div class="card">
+          <h2>自然拼读 · 见词能读</h2>
+          <p class="muted small" style="margin-top:6px">
+            会音标是「查字典能读」，会拼读是「看见生词直接读出来」。这两件事都要，但拼读更快。
+          </p>
+          <div class="howdo">
+            <b>看到不认识的词，按这四步走：</b>
+            <span>① 找元音字母 → ② 看它前面有没有辅音「关住」→ ③ 找字母组合（sh / ee / ar…）→ ④ 拼起来读一次，再点 🔊 对一遍。</span>
+          </div>
+          <div class="row" style="margin-top:12px">
+            <button class="btn ghostline" id="phExpandAll">🙈 遮住口诀，先自己猜</button>
+          </div>
+        </div>
+        <div id="phonicsGroups"></div>
+      </div>
+
+      <!-- 关联记忆 -->
+      <div class="subpanel" id="sub-family">
+        <div class="card">
+          <h2>关联记忆 · 把单词串成网</h2>
+          <p class="muted small" style="margin-top:6px">
+            孤零零的一个词最难记。给它找几个「亲戚」——同一个词根、同一个场景、同一个尾巴——记一个等于记一串。
+          </p>
+          <div class="howdo">
+            <b>怎么用这一页：</b>
+            <span>先看中间的词根和它的意思，再顺着往下读「亲戚」，每读一个点一下 🔊。最后合上书，只看词根，把整串说出来。</span>
+          </div>
+        </div>
+        <div id="familyGroups"></div>
+      </div>
+
+      <!-- 跟读对比 -->
+      <div class="subpanel" id="sub-pron">
+        <div class="card">
+          <h2>🎤 跟读 · 和自己的声音比一比</h2>
+          <p class="muted small" style="margin-top:6px">
+            先听标准音，再录一遍自己说的，然后把两条波形摆在一起看。听自己的声音是最快的纠音办法。
+          </p>
+          <div class="howdo">
+            <b>一个词走五步：</b>
+            <span>① 听标准 → ② 按住 🎤 说一遍 → ③ 松手自动回放你的 → ④ 点「A/B 对比」标准和你连着放 → ⑤ 看波形和时长，像就打勾，不像再录。</span>
+          </div>
+          <p class="muted small" style="margin-top:10px">录音只在这台设备上，不上传、不联网。</p>
+        </div>
+
+        <div class="card">
+          <h3>挑一组，再挑一个词</h3>
+          <div class="subnav pronnav" id="pronGroups" style="margin-top:12px"></div>
+          <div class="proofwords" id="pronWords"></div>
+        </div>
+
+        <div class="card proncard">
+          <div class="pronhead">
+            <div>
+              <div class="pword" id="pWord">—</div>
+              <div class="pipa" id="pIpa"></div>
+            </div>
+            <div class="pcount" id="pCount"></div>
+          </div>
+
+          <button class="btn primary big recbtn" id="pRec">🎤 按住说</button>
+
+          <div class="pronbtns">
+            <button class="btn" id="pListen">🔊 听标准</button>
+            <button class="btn" id="pSlow">🐢 听慢速</button>
+            <button class="btn" id="pMine">▶ 听我的</button>
+            <button class="btn orange" id="pAB">🔄 A/B 对比</button>
+          </div>
+
+          <div class="pwavewrap">
+            <div class="pwrow"><span class="pwlab">标准</span><canvas class="pwave" id="waveStd" width="560" height="56"></canvas></div>
+            <div class="pwrow"><span class="pwlab">你的</span><canvas class="pwave" id="waveMine" width="560" height="56"></canvas></div>
+          </div>
+          <div class="pmeta" id="pMeta">还没有录音。按住上面的按钮说一遍。</div>
+
+          <div class="pjudge">
+            <button class="btn good" id="pLike">😎 这个像</button>
+            <button class="btn bad" id="pRetry">🔁 再来一遍</button>
+          </div>
+
+          <p class="muted small" id="pRecog" style="margin-top:10px"></p>
+
+          <div class="pnav">
+            <button class="btn ghostline" id="pPrev">← 上一个</button>
+            <button class="btn ghostline" id="pNext">下一个 →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 词块 ============ -->
+    <section class="panel" id="panel-cards">
+      <div class="card unitcard">
+        <div class="unithead">
+          <b>📚 选一个单元练</b>
+          <span class="muted small" id="unitStat">全部 100 词 · 已掌握 0</span>
+        </div>
+        <div class="unitbar" id="unitbarCards"></div>
+        <p class="muted small unithint">S = Starter（起始单元，衔接小学）｜U = Unit（正式单元）。选一个单元，学词、复习、听写、读背都只看这一单元。</p>
+      </div>
+      <div class="card importcard">
+        <div class="imphead" id="importToggle">
+          <span>📥 导入自己的词表（课本词汇表可以直接粘进来）</span>
+          <span class="imparrow">▾</span>
+        </div>
+        <div id="importBody" style="display:none">
+          <p class="muted small">一行一个词，英文在前、中文在后即可，中间空格、逗号、Tab 都行。例如 <code>library 图书馆</code>、<code>be good at 擅长</code>。</p>
+          <textarea id="importText" rows="6" placeholder="hello 你好&#10;library 图书馆&#10;be good at 擅长"></textarea>
+          <div class="btnrow">
+            <button class="btn primary" id="importBtn">导入到「我的词表」</button>
+            <button class="btn" id="importClearBtn">清空我的词表</button>
+          </div>
+          <p class="muted small" id="importCount"></p>
+          <p class="muted small">导入的词先用系统发音；想要和课本配套的高质量人声，把词表发我，我批量生成。</p>
+        </div>
+      </div>
+
+      <div class="card study">
+        <div class="sessmeta">
+          <span id="sessLabel">今日新词</span>
+          <span id="sessCount">0 / 8</span>
+        </div>
+        <div class="sessbar"><i id="sessBar"></i></div>
+
+        <div class="flipwrap">
+          <div class="flip" id="flipCard">
+            <div class="face front">
+              <div class="zh" id="fZh">点击开始</div>
+              <div class="hint" id="fHint">先在心里想英文，想好了点卡片翻面</div>
+              <div class="tapme" id="tapme">👆 点我翻面</div>
+            </div>
+            <div class="face back">
+              <div class="en" id="bEn">—</div>
+              <div class="ipa" id="bIpa"></div>
+              <div class="meta" id="bMeta"></div>
+              <div class="ex" id="bEx"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row" id="studyActions" style="display:none">
+          <button class="btn bad" id="btnForgot">😵 想不起来</button>
+          <button class="btn good" id="btnKnow">😎 记住了</button>
+        </div>
+        <div class="row" id="startStudyRow">
+          <button class="btn primary big" id="btnStartStudy">🎴 开始学 25 张新词</button>
+        </div>
+        <div class="row">
+          <button class="btn ghostline" id="btnReview">🔁 复习到期卡片</button>
+          <button class="btn ghostline" id="btnSpeakCard">🔊 读这个词</button>
+        </div>
+        <p class="muted small" style="margin-top:12px">
+          不用抄写，全程点按。想动手就用「空中写」——手指按音节在桌上划一遍。<br>
+          25 个不用一口气做完：做到一半直接退出，喝口水，回来点「开始学新词」接着上次的位置继续。
+        </p>
+      </div>
+
+      <div class="card" id="cardDoneCard" style="display:none">
+        <h3>🎉 这一轮搞定！</h3>
+        <p class="muted small" style="margin-top:10px;font-size:13.5px" id="roundSummary"></p>
+        <div class="row">
+          <button class="btn primary" id="btnNextRound">再战一轮</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 读背 ============ -->
+    <section class="panel" id="panel-articles">
+      <div class="card" id="artIndex">
+        <h2>📖 读背小短文</h2>
+        <p class="muted small" style="margin-top:6px">
+          每篇 8 句，全是这一单元的词块。先「听一句、跟一句」，再「看中文说英文」，最后「挖空背」。
+        </p>
+        <div class="unitbar" id="unitbarArt" style="margin-top:14px"></div>
+        <div class="artgrid" id="artGrid"></div>
+      </div>
+
+      <div id="artDetail" style="display:none">
+        <div class="card">
+          <button class="btn ghostline" id="artBack" style="margin-bottom:12px">← 回到列表</button>
+          <img class="artbanner" id="artImg" alt="">
+          <h2 id="artTitle"></h2>
+          <p class="muted small" id="artTheme" style="margin-top:4px"></p>
+          <div class="row" style="margin-top:12px">
+            <button class="btn primary" id="artPlayAll">▶ 整篇连读</button>
+            <button class="btn orange" id="artPlaySlow">🐢 慢速跟读</button>
+          </div>
+          <div class="row">
+            <button class="btn ghostline" id="artToggleZh">👀 遮住中文</button>
+            <button class="btn ghostline" id="artToggleBlank">✍️ 挖空背</button>
+            <button class="btn ghostline" id="artStop">⏸ 停止</button>
+          </div>
+          <p class="muted small" style="margin-top:8px" id="artHint">点句子旁边的 🔊 单独听这一句。</p>
+        </div>
+        <div class="card">
+          <ol class="artlines" id="artLines"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 听写 ============ -->
+    <section class="panel" id="panel-dictation">
+      <div class="card">
+        <h2>✍️ 听写 · 只听声音写下来</h2>
+        <p class="muted small" style="margin-top:6px">
+          点「播放」，听到什么写什么。写错的会自动回第一盒，明天再来找你。
+        </p>
+        <div class="unitbar" id="unitbarDict" style="margin-top:14px"></div>
+        <div class="dmonly">
+          <div class="spdchips" id="dictModeChips">
+            <button class="spdchip on" data-dm="word">🔤 听单词</button>
+            <button class="spdchip" data-dm="phrase">💬 听短语</button>
+          </div>
+          <p class="muted small" id="dictModeTip">听一个词，写这个词。答完对答案，错的自动回第一盒。</p>
+        </div>
+        <div class="row">
+          <button class="btn primary" id="dictStart">▶ 开始听写（5 个）</button>
+          <button class="btn ghostline" id="dictReplay">🔊 再听一遍</button>
+        </div>
+      </div>
+
+      <div class="card" id="dictBox" style="display:none">
+        <div class="sessmeta">
+          <span id="dictLabel">第 1 / 5 个</span>
+          <span id="dictScore">正确 0</span>
+        </div>
+        <div class="sessbar"><i id="dictBar"></i></div>
+
+        <p class="muted small" id="dictHint" style="margin-bottom:8px;font-size:13.5px">听发音，写出英文单词</p>
+        <input class="input" id="dictInput" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="在这里拼写…">
+        <div class="row">
+          <button class="btn primary" id="dictCheck">提交</button>
+          <button class="btn ghostline" id="dictShow">看答案</button>
+        </div>
+        <div class="result" id="dictResult" style="display:none"></div>
+      </div>
+    </section>
+
+    <!-- ============ 擂台 ============ -->
+    <section class="panel" id="panel-duel">
+
+      <!-- 备战 -->
+      <div id="duelHome">
+        <div class="card">
+          <h2>⚔️ 单词擂台</h2>
+          <p class="muted small" style="margin-top:6px">
+            答对扣对方血，连对伤害更高；连对 5 次攒满能量放大招。词只从上面选的那个单元里出。
+          </p>
+
+          <div class="dsec">
+            <b>① 谁打谁</b>
+            <div class="dopts" id="duelMode">
+              <button class="dopt on" data-v="bot">🤖 我一个人打电脑</button>
+              <button class="dopt" data-v="pvp">👨‍👧 两个人打（横屏更好）</button>
+            </div>
+          </div>
+
+          <div class="dsec" id="duelDiffSec">
+            <b>② 对手多强</b>
+            <div class="dopts" id="duelDiff"></div>
+          </div>
+
+          <div class="dsec">
+            <b>③ 出什么题</b>
+            <div class="dopts" id="duelQuiz">
+              <button class="dopt on" data-v="zh2en">看中文选英文</button>
+              <button class="dopt" data-v="en2zh">看英文选中文</button>
+              <button class="dopt" data-v="mix">混合</button>
+            </div>
+          </div>
+
+          <div class="dsec">
+            <b>④ 打多久</b>
+            <div class="dopts" id="duelLen">
+              <button class="dopt" data-v="90">短局 90 秒</button>
+              <button class="dopt on" data-v="180">标准 3 分钟</button>
+              <button class="dopt" data-v="300">长局 5 分钟</button>
+              <button class="dopt" data-v="0">打完血为止</button>
+            </div>
+          </div>
+
+          <div class="dsec">
+            <b>⑤ 每题几秒</b>
+            <div class="dopts" id="duelPerQ">
+              <button class="dopt" data-v="5">5 秒</button>
+              <button class="dopt on" data-v="8">8 秒</button>
+              <button class="dopt" data-v="12">12 秒</button>
+              <button class="dopt" data-v="0">不限时</button>
+            </div>
+          </div>
+
+          <div class="dsec">
+            <b>⑥ 挑一个英雄</b>
+            <div class="herosel" id="duelHeroes"></div>
+          </div>
+
+          <p class="muted small" id="duelPool" style="margin-top:14px"></p>
+          <div class="row">
+            <button class="btn primary big" id="duelStart">⚔️ 开战</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 对局 -->
+      <div id="duelArena" style="display:none">
+        <div class="card arena">
+          <div class="duelhud">
+            <div class="fighter" id="fA">
+              <div class="fav" id="favA">🔥</div>
+              <div class="fmeta">
+                <b id="fnA">你</b>
+                <span class="fst" id="fstA">连击 0</span>
+              </div>
+              <div class="hpbar"><i id="hpA"></i><em id="hpTxtA">100</em></div>
+              <div class="enbar"><b id="engA"></b></div>
+            </div>
+
+            <div class="vsbadge">VS</div>
+
+            <div class="fighter right" id="fB">
+              <div class="fav" id="favB">🤖</div>
+              <div class="fmeta">
+                <b id="fnB">电脑</b>
+                <span class="fst" id="fstB">连击 0</span>
+              </div>
+              <div class="hpbar"><i id="hpB"></i><em id="hpTxtB">100</em></div>
+              <div class="enbar"><b id="engB"></b></div>
+            </div>
+          </div>
+
+          <div class="qtimer"><i id="qTimerBar"></i></div>
+
+          <div class="qtop">
+            <span id="duelTurn">你的回合</span>
+            <span id="duelLeft">剩余 3:00</span>
+          </div>
+
+          <div class="qprompt" id="qPrompt">—</div>
+          <div class="qsub" id="qSub"></div>
+          <button class="btn ghostline qspeak" id="qSpeak">🔊 读一遍</button>
+
+          <div class="opts" id="qOpts"></div>
+
+          <div class="qfoot">
+            <button class="btn ghostline" id="duelQuit">退出</button>
+            <span id="qCombo" class="qcombo"></span>
+          </div>
+        </div>
+        <div class="dmgfly" id="dmgFly"></div>
+      </div>
+
+      <!-- 结算 -->
+      <div id="duelEnd" style="display:none">
+        <div class="card">
+          <h2 id="deTitle">🏆 你赢了</h2>
+          <p class="muted small" id="deSub" style="margin-top:6px"></p>
+          <div class="destats" id="deStats"></div>
+          <h3 style="margin-top:18px">📕 这局错的词</h3>
+          <ul class="wronglist" id="deWrong"></ul>
+          <div class="row" style="margin-top:16px">
+            <button class="btn primary" id="duelAgain">⚔️ 再来一局</button>
+            <button class="btn ghostline" id="duelBackHome">← 回备战页</button>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ============ 进度 ============ -->
+    <section class="panel" id="panel-progress">
+      <div class="card">
+        <h3>🏅 我的成就</h3>
+        <div id="badgeGrid" style="margin-top:14px"></div>
+      </div>
+
+      <div class="card">
+        <h3>📚 每个单元学了多少</h3>
+        <p class="muted small" style="margin-top:6px">点单元名进去练。紫色条是这个单元里「已经进了第 4、5 盒」的词。</p>
+        <div class="unitprog" id="unitProgress" style="margin-top:14px"></div>
+      </div>
+
+      <div class="card">
+        <h3>📦 五个盒子 · 间隔重复</h3>
+        <p class="muted small" style="margin-top:6px">答对进下一盒，答错退回第一盒。盒子越深，下次复习隔得越久。</p>
+        <div class="boxbars" id="boxBars" style="margin-top:14px"></div>
+      </div>
+
+      <div class="card">
+        <h3>📕 错词本</h3>
+        <p class="muted small" style="margin-top:6px">错过两次以上的词会自动进来。点一条可以听发音。</p>
+        <ul class="wronglist" id="wrongList"></ul>
+      </div>
+
+      <div class="card">
+        <h3>🗺️ 学习地图</h3>
+        <ul class="timeline" id="planList" style="margin-top:10px"></ul>
+      </div>
+
+      <div class="card">
+        <div class="row" style="margin-top:0">
+          <button class="btn ghostline" id="btnExport">导出记录</button>
+          <button class="btn danger" id="btnReset">清空进度</button>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="audio/map.js"></script>
+<script src="audio/tts/manifest.js"></script>
+  <script src="audio/gb/manifest.js"></script>
+<script src="audio/art/manifest.js"></script>
+<script src="img/data-uris.js"></script>
+<script src="data-words.js"></script>
+<script src="data-words2.js"></script>
+<script src="data-primary.js"></script>
+<script src="data.js"></script>
+<script src="data-articles.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

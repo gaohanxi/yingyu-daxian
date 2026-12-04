@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img">
+
+  <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#dff0ff"/><stop offset="100%" stop-color="#f7fbff"/>
+  </linearGradient></defs>
+  <rect width="640" height="360" rx="26" fill="url(#sk)"/>
+  <circle cx="552" cy="66" r="34" fill="#ffc93c" opacity=".95"/>
+  <circle cx="552" cy="66" r="46" fill="#ffc93c" opacity=".22"/>
+  <ellipse cx="120" cy="70" rx="46" ry="20" fill="#fff" opacity=".9"/>
+  <ellipse cx="156" cy="62" rx="34" ry="16" fill="#fff" opacity=".9"/>
+  <ellipse cx="330" cy="46" rx="38" ry="15" fill="#fff" opacity=".75"/>
+  <ellipse cx="366" cy="52" rx="26" ry="12" fill="#fff" opacity=".75"/>
+  <path d="M0 268 q 160 -34 320 0 q 160 34 320 0 L 640 360 L 0 360 z" fill="#bfe9c9"/>
+  <path d="M0 302 q 160 -26 320 0 q 160 26 320 0 L 640 360 L 0 360 z" fill="#a9dfb8"/>
+  <ellipse cx="320" cy="322" rx="240" ry="16" fill="#8fd4a3" opacity=".55"/>
+  <path d="M 154 274 q 0 -99 46 -99 q 46 0 46 99 z" fill="#ff8a3d"/>
+  <rect x="186" y="232" width="28" height="62" rx="12" fill="#3f4a63"/>
+  <rect x="216" y="232" width="28" height="62" rx="12" fill="#3f4a63"/>
+  <circle cx="200" cy="178" r="40" fill="#ffd9bd"/><path d="M 160 178 a 40 40 0 0 1 80 0 z" fill="#3a3144"/><path d="M 160 178 a 40 40 0 0 1 80 0 z" fill="#3a3144" transform="translate(0,-7.199999999999999)"/><circle cx="186.4" cy="182" r="4.4" fill="#3a3144"/><circle cx="213.6" cy="182" r="4.4" fill="#3a3144"/><circle cx="178" cy="194.8" r="5.2" fill="#ffa8c2" opacity=".7"/><circle cx="222" cy="194.8" r="5.2" fill="#ffa8c2" opacity=".7"/><path d="M 191.2 196 q 8.8 11.200000000000001 17.6 0" stroke="#3a3144" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <path d="M160 214 q -26 -6 -34 -30" stroke="#ffd9bd" stroke-width="15" fill="none" stroke-linecap="round"/>
+  <circle cx="126" cy="182" r="10" fill="#ffd9bd"/>
+
+  <path d="M 386 276 q 0 -93 44 -93 q 44 0 44 93 z" fill="#7c5cff"/>
+  <rect x="416" y="236" width="26" height="58" rx="12" fill="#e0576f"/>
+  <rect x="446" y="236" width="26" height="58" rx="12" fill="#e0576f"/>
+  <circle cx="430" cy="186" r="38" fill="#f0b98d"/><path d="M 392 186 a 38 38 0 0 1 76 0 z" fill="#5c4632"/><path d="M 392 186 a 38 38 0 0 1 76 0 z" fill="#5c4632" transform="translate(0,-6.84)"/><circle cx="417.08" cy="189.8" r="4.18" fill="#3a3144"/><circle cx="442.92" cy="189.8" r="4.18" fill="#3a3144"/><circle cx="409.1" cy="201.96" r="4.94" fill="#ffa8c2" opacity=".7"/><circle cx="450.9" cy="201.96" r="4.94" fill="#ffa8c2" opacity=".7"/><path d="M 421.64 203.1 q 8.36 10.64 16.72 0" stroke="#3a3144" stroke-width="3.04" fill="none" stroke-linecap="round"/>
+  <path d="M470 220 q 24 -8 34 -32" stroke="#f0b98d" stroke-width="15" fill="none" stroke-linecap="round"/>
+  <circle cx="504" cy="188" r="10" fill="#f0b98d"/>
+
+  <g transform="translate(270,78)">
+    <rect x="0" y="0" width="150" height="66" rx="22" fill="#fff"/>
+    <path d="M52 64 l -14 22 l 28 -22 z" fill="#fff"/>
+    <text x="75" y="42" font-size="26" text-anchor="middle" font-family="Verdana,sans-serif" fill="#ff8a3d" font-weight="bold">Hello!</text>
+  </g>
+  <path d="M290 150 l -12 -18 l 14 4 l 6 -16 l 6 16 l 14 -4 l -12 18 z" fill="#ff5d8f" opacity=".9"/>
+
+</svg>

@@ -1,0 +1,4034 @@
+{
+ "After school, I do my homework first.": {
+  "s": "audio/tts/after_school_i_do_my_homework_first.mp3",
+  "slow": "audio/tts/after_school_i_do_my_homework_first_slow.mp3"
+ },
+ "And what's that?": {
+  "s": "audio/tts/and_what_s_that.mp3",
+  "slow": "audio/tts/and_what_s_that_slow.mp3"
+ },
+ "April": {
+  "s": "audio/tts/april.mp3",
+  "slow": "audio/tts/april_slow.mp3"
+ },
+ "August": {
+  "s": "audio/tts/august.mp3",
+  "slow": "audio/tts/august_slow.mp3"
+ },
+ "Black and white go well together.": {
+  "s": "audio/tts/black_and_white_go_well_together.mp3",
+  "slow": "audio/tts/black_and_white_go_well_together_slow.mp3"
+ },
+ "Can you spell your name?": {
+  "s": "audio/tts/can_you_spell_your_name.mp3",
+  "slow": "audio/tts/can_you_spell_your_name_slow.mp3"
+ },
+ "China": {
+  "s": "audio/tts/china.mp3",
+  "slow": "audio/tts/china_slow.mp3"
+ },
+ "Chinese": {
+  "s": "audio/tts/chinese.mp3",
+  "slow": "audio/tts/chinese_slow.mp3"
+ },
+ "Come and join us!": {
+  "s": "audio/tts/come_and_join_us.mp3",
+  "slow": "audio/tts/come_and_join_us_slow.mp3"
+ },
+ "December": {
+  "s": "audio/tts/december.mp3",
+  "slow": "audio/tts/december_slow.mp3"
+ },
+ "English": {
+  "s": "audio/tts/english.mp3",
+  "slow": "audio/tts/english_slow.mp3"
+ },
+ "English club": {
+  "s": "audio/tts/english_club.mp3",
+  "slow": "audio/tts/english_club_slow.mp3"
+ },
+ "Excuse me.": {
+  "s": "audio/tts/excuse_me.mp3",
+  "slow": "audio/tts/excuse_me_slow.mp3"
+ },
+ "February": {
+  "s": "audio/tts/february.mp3",
+  "slow": "audio/tts/february_slow.mp3"
+ },
+ "Friday": {
+  "s": "audio/tts/friday.mp3",
+  "slow": "audio/tts/friday_slow.mp3"
+ },
+ "Geography helps me know the world.": {
+  "s": "audio/tts/geography_helps_me_know_the_world.mp3",
+  "slow": "audio/tts/geography_helps_me_know_the_world_slow.mp3"
+ },
+ "Good morning, everyone!": {
+  "s": "audio/tts/good_morning_everyone.mp3",
+  "slow": "audio/tts/good_morning_everyone_slow.mp3"
+ },
+ "Good morning.": {
+  "s": "audio/tts/good_morning.mp3",
+  "slow": "audio/tts/good_morning_slow.mp3"
+ },
+ "He can dance, too.": {
+  "s": "audio/tts/he_can_dance_too.mp3",
+  "slow": "audio/tts/he_can_dance_too_slow.mp3"
+ },
+ "He comes from Canada.": {
+  "s": "audio/tts/he_comes_from_canada.mp3",
+  "slow": "audio/tts/he_comes_from_canada_slow.mp3"
+ },
+ "He is good at sports.": {
+  "s": "audio/tts/he_is_good_at_sports.mp3",
+  "slow": "audio/tts/he_is_good_at_sports_slow.mp3"
+ },
+ "He is my classmate, too.": {
+  "s": "audio/tts/he_is_my_classmate_too.mp3",
+  "slow": "audio/tts/he_is_my_classmate_too_slow.mp3"
+ },
+ "His first name is Tom, and his last name is Green.": {
+  "s": "audio/tts/his_first_name_is_tom_and_his_last_name_is_green.mp3",
+  "slow": "audio/tts/his_first_name_is_tom_and_his_last_name_is_green_slow.mp3"
+ },
+ "His hobby is playing basketball.": {
+  "s": "audio/tts/his_hobby_is_playing_basketball.mp3",
+  "slow": "audio/tts/his_hobby_is_playing_basketball_slow.mp3"
+ },
+ "How are you today?": {
+  "s": "audio/tts/how_are_you_today.mp3",
+  "slow": "audio/tts/how_are_you_today_slow.mp3"
+ },
+ "How are you?": {
+  "s": "audio/tts/how_are_you.mp3",
+  "slow": "audio/tts/how_are_you_slow.mp3"
+ },
+ "How much?": {
+  "s": "audio/tts/how_much.mp3",
+  "slow": "audio/tts/how_much_slow.mp3"
+ },
+ "How old are you?": {
+  "s": "audio/tts/how_old_are_you.mp3",
+  "slow": "audio/tts/how_old_are_you_slow.mp3"
+ },
+ "How old are you? I am thirteen.": {
+  "s": "audio/tts/how_old_are_you_i_am_thirteen.mp3",
+  "slow": "audio/tts/how_old_are_you_i_am_thirteen_slow.mp3"
+ },
+ "I": {
+  "s": "audio/tts/i.mp3",
+  "slow": "audio/tts/i_slow.mp3"
+ },
+ "I am fine, thank you.": {
+  "s": "audio/tts/i_am_fine_thank_you.mp3",
+  "slow": "audio/tts/i_am_fine_thank_you_slow.mp3"
+ },
+ "I can sing, but I can't play the piano.": {
+  "s": "audio/tts/i_can_sing_but_i_can_t_play_the_piano.mp3",
+  "slow": "audio/tts/i_can_sing_but_i_can_t_play_the_piano_slow.mp3"
+ },
+ "I go to bed at nine thirty.": {
+  "s": "audio/tts/i_go_to_bed_at_nine_thirty.mp3",
+  "slow": "audio/tts/i_go_to_bed_at_nine_thirty_slow.mp3"
+ },
+ "I go to school by bike.": {
+  "s": "audio/tts/i_go_to_school_by_bike.mp3",
+  "slow": "audio/tts/i_go_to_school_by_bike_slow.mp3"
+ },
+ "I have breakfast at seven o'clock.": {
+  "s": "audio/tts/i_have_breakfast_at_seven_o_clock.mp3",
+  "slow": "audio/tts/i_have_breakfast_at_seven_o_clock_slow.mp3"
+ },
+ "I like blue and green.": {
+  "s": "audio/tts/i_like_blue_and_green.mp3",
+  "slow": "audio/tts/i_like_blue_and_green_slow.mp3"
+ },
+ "I love my parents very much.": {
+  "s": "audio/tts/i_love_my_parents_very_much.mp3",
+  "slow": "audio/tts/i_love_my_parents_very_much_slow.mp3"
+ },
+ "I usually get up at six thirty.": {
+  "s": "audio/tts/i_usually_get_up_at_six_thirty.mp3",
+  "slow": "audio/tts/i_usually_get_up_at_six_thirty_slow.mp3"
+ },
+ "I want to have a party at home.": {
+  "s": "audio/tts/i_want_to_have_a_party_at_home.mp3",
+  "slow": "audio/tts/i_want_to_have_a_party_at_home_slow.mp3"
+ },
+ "I want to join the music club.": {
+  "s": "audio/tts/i_want_to_join_the_music_club.mp3",
+  "slow": "audio/tts/i_want_to_join_the_music_club_slow.mp3"
+ },
+ "I will invite all my good friends.": {
+  "s": "audio/tts/i_will_invite_all_my_good_friends.mp3",
+  "slow": "audio/tts/i_will_invite_all_my_good_friends_slow.mp3"
+ },
+ "ID card": {
+  "s": "audio/tts/id_card.mp3",
+  "slow": "audio/tts/id_card_slow.mp3"
+ },
+ "IT": {
+  "s": "audio/tts/it.mp3",
+  "slow": "audio/tts/it_slow.mp3"
+ },
+ "Is this your ...?": {
+  "s": "audio/tts/is_this_your.mp3",
+  "slow": "audio/tts/is_this_your_slow.mp3"
+ },
+ "Is this your book?": {
+  "s": "audio/tts/is_this_your_book.mp3",
+  "slow": "audio/tts/is_this_your_book_slow.mp3"
+ },
+ "Is this your dictionary?": {
+  "s": "audio/tts/is_this_your_dictionary.mp3",
+  "slow": "audio/tts/is_this_your_dictionary_slow.mp3"
+ },
+ "It is interesting, and I like it because of my teacher.": {
+  "s": "audio/tts/it_is_interesting_and_i_like_it_because_of_my_teacher.mp3",
+  "slow": "audio/tts/it_is_interesting_and_i_like_it_because_of_my_teacher_slow.mp3"
+ },
+ "It's a ruler.": {
+  "s": "audio/tts/it_s_a_ruler.mp3",
+  "slow": "audio/tts/it_s_a_ruler_slow.mp3"
+ },
+ "It's my schoolbag.": {
+  "s": "audio/tts/it_s_my_schoolbag.mp3",
+  "slow": "audio/tts/it_s_my_schoolbag_slow.mp3"
+ },
+ "It's red and white.": {
+  "s": "audio/tts/it_s_red_and_white.mp3",
+  "slow": "audio/tts/it_s_red_and_white_slow.mp3"
+ },
+ "January": {
+  "s": "audio/tts/january.mp3",
+  "slow": "audio/tts/january_slow.mp3"
+ },
+ "July": {
+  "s": "audio/tts/july.mp3",
+  "slow": "audio/tts/july_slow.mp3"
+ },
+ "June": {
+  "s": "audio/tts/june.mp3",
+  "slow": "audio/tts/june_slow.mp3"
+ },
+ "Look at this cup.": {
+  "s": "audio/tts/look_at_this_cup.mp3",
+  "slow": "audio/tts/look_at_this_cup_slow.mp3"
+ },
+ "Look at this photo of my family.": {
+  "s": "audio/tts/look_at_this_photo_of_my_family.mp3",
+  "slow": "audio/tts/look_at_this_photo_of_my_family_slow.mp3"
+ },
+ "March": {
+  "s": "audio/tts/march.mp3",
+  "slow": "audio/tts/march_slow.mp3"
+ },
+ "Maths is difficult for me, but I work hard.": {
+  "s": "audio/tts/maths_is_difficult_for_me_but_i_work_hard.mp3",
+  "slow": "audio/tts/maths_is_difficult_for_me_but_i_work_hard_slow.mp3"
+ },
+ "May": {
+  "s": "audio/tts/may.mp3",
+  "slow": "audio/tts/may_slow.mp3"
+ },
+ "Monday": {
+  "s": "audio/tts/monday.mp3",
+  "slow": "audio/tts/monday_slow.mp3"
+ },
+ "My birthday is on May sixth.": {
+  "s": "audio/tts/my_birthday_is_on_may_sixth.mp3",
+  "slow": "audio/tts/my_birthday_is_on_may_sixth_slow.mp3"
+ },
+ "My classroom is on the second floor.": {
+  "s": "audio/tts/my_classroom_is_on_the_second_floor.mp3",
+  "slow": "audio/tts/my_classroom_is_on_the_second_floor_slow.mp3"
+ },
+ "My eraser is in the pencil box.": {
+  "s": "audio/tts/my_eraser_is_in_the_pencil_box.mp3",
+  "slow": "audio/tts/my_eraser_is_in_the_pencil_box_slow.mp3"
+ },
+ "My favourite subject is history.": {
+  "s": "audio/tts/my_favourite_subject_is_history.mp3",
+  "slow": "audio/tts/my_favourite_subject_is_history_slow.mp3"
+ },
+ "My friend can play the guitar very well.": {
+  "s": "audio/tts/my_friend_can_play_the_guitar_very_well.mp3",
+  "slow": "audio/tts/my_friend_can_play_the_guitar_very_well_slow.mp3"
+ },
+ "My grandfather and grandmother live with us.": {
+  "s": "audio/tts/my_grandfather_and_grandmother_live_with_us.mp3",
+  "slow": "audio/tts/my_grandfather_and_grandmother_live_with_us_slow.mp3"
+ },
+ "My name is Li Hua.": {
+  "s": "audio/tts/my_name_is_li_hua.mp3",
+  "slow": "audio/tts/my_name_is_li_hua_slow.mp3"
+ },
+ "My school is beautiful. I like it.": {
+  "s": "audio/tts/my_school_is_beautiful_i_like_it.mp3",
+  "slow": "audio/tts/my_school_is_beautiful_i_like_it_slow.mp3"
+ },
+ "Nice to meet you.": {
+  "s": "audio/tts/nice_to_meet_you.mp3",
+  "slow": "audio/tts/nice_to_meet_you_slow.mp3"
+ },
+ "No, it isn't.": {
+  "s": "audio/tts/no_it_isn_t.mp3",
+  "slow": "audio/tts/no_it_isn_t_slow.mp3"
+ },
+ "No, it isn't. It's hers.": {
+  "s": "audio/tts/no_it_isn_t_it_s_hers.mp3",
+  "slow": "audio/tts/no_it_isn_t_it_s_hers_slow.mp3"
+ },
+ "November": {
+  "s": "audio/tts/november.mp3",
+  "slow": "audio/tts/november_slow.mp3"
+ },
+ "Now he lives in Beijing with his parents.": {
+  "s": "audio/tts/now_he_lives_in_beijing_with_his_parents.mp3",
+  "slow": "audio/tts/now_he_lives_in_beijing_with_his_parents_slow.mp3"
+ },
+ "OK": {
+  "s": "audio/tts/ok.mp3",
+  "slow": "audio/tts/ok_slow.mp3"
+ },
+ "October": {
+  "s": "audio/tts/october.mp3",
+  "slow": "audio/tts/october_slow.mp3"
+ },
+ "Our school has many clubs.": {
+  "s": "audio/tts/our_school_has_many_clubs.mp3",
+  "slow": "audio/tts/our_school_has_many_clubs_slow.mp3"
+ },
+ "PE": {
+  "s": "audio/tts/pe.mp3",
+  "slow": "audio/tts/pe_slow.mp3"
+ },
+ "Please keep your desk tidy.": {
+  "s": "audio/tts/please_keep_your_desk_tidy.mp3",
+  "slow": "audio/tts/please_keep_your_desk_tidy_slow.mp3"
+ },
+ "Saturday": {
+  "s": "audio/tts/saturday.mp3",
+  "slow": "audio/tts/saturday_slow.mp3"
+ },
+ "School starts at half past seven.": {
+  "s": "audio/tts/school_starts_at_half_past_seven.mp3",
+  "slow": "audio/tts/school_starts_at_half_past_seven_slow.mp3"
+ },
+ "Science is fun. We do experiments.": {
+  "s": "audio/tts/science_is_fun_we_do_experiments.mp3",
+  "slow": "audio/tts/science_is_fun_we_do_experiments_slow.mp3"
+ },
+ "See you tomorrow!": {
+  "s": "audio/tts/see_you_tomorrow.mp3",
+  "slow": "audio/tts/see_you_tomorrow_slow.mp3"
+ },
+ "See you.": {
+  "s": "audio/tts/see_you.mp3",
+  "slow": "audio/tts/see_you_slow.mp3"
+ },
+ "September": {
+  "s": "audio/tts/september.mp3",
+  "slow": "audio/tts/september_slow.mp3"
+ },
+ "She teaches us very well.": {
+  "s": "audio/tts/she_teaches_us_very_well.mp3",
+  "slow": "audio/tts/she_teaches_us_very_well_slow.mp3"
+ },
+ "Sometimes I play football with my friends.": {
+  "s": "audio/tts/sometimes_i_play_football_with_my_friends.mp3",
+  "slow": "audio/tts/sometimes_i_play_football_with_my_friends_slow.mp3"
+ },
+ "Sunday": {
+  "s": "audio/tts/sunday.mp3",
+  "slow": "audio/tts/sunday_slow.mp3"
+ },
+ "T-shirt": {
+  "s": "audio/tts/t_shirt.mp3",
+  "slow": "audio/tts/t_shirt_slow.mp3"
+ },
+ "Thank you for ...": {
+  "s": "audio/tts/thank_you_for.mp3",
+  "slow": "audio/tts/thank_you_for_slow.mp3"
+ },
+ "Thank you for your presents!": {
+  "s": "audio/tts/thank_you_for_your_presents.mp3",
+  "slow": "audio/tts/thank_you_for_your_presents_slow.mp3"
+ },
+ "That little girl is my cousin.": {
+  "s": "audio/tts/that_little_girl_is_my_cousin.mp3",
+  "slow": "audio/tts/that_little_girl_is_my_cousin_slow.mp3"
+ },
+ "That's all right.": {
+  "s": "audio/tts/that_s_all_right.mp3",
+  "slow": "audio/tts/that_s_all_right_slow.mp3"
+ },
+ "The chess club is quiet and fun.": {
+  "s": "audio/tts/the_chess_club_is_quiet_and_fun.mp3",
+  "slow": "audio/tts/the_chess_club_is_quiet_and_fun_slow.mp3"
+ },
+ "The leaves are green in spring.": {
+  "s": "audio/tts/the_leaves_are_green_in_spring.mp3",
+  "slow": "audio/tts/the_leaves_are_green_in_spring_slow.mp3"
+ },
+ "The library is next to the lab.": {
+  "s": "audio/tts/the_library_is_next_to_the_lab.mp3",
+  "slow": "audio/tts/the_library_is_next_to_the_lab_slow.mp3"
+ },
+ "The playground is very big.": {
+  "s": "audio/tts/the_playground_is_very_big.mp3",
+  "slow": "audio/tts/the_playground_is_very_big_slow.mp3"
+ },
+ "The sky is blue today.": {
+  "s": "audio/tts/the_sky_is_blue_today.mp3",
+  "slow": "audio/tts/the_sky_is_blue_today_slow.mp3"
+ },
+ "Then I brush my teeth and wash my face.": {
+  "s": "audio/tts/then_i_brush_my_teeth_and_wash_my_face.mp3",
+  "slow": "audio/tts/then_i_brush_my_teeth_and_wash_my_face_slow.mp3"
+ },
+ "There are many buildings here.": {
+  "s": "audio/tts/there_are_many_buildings_here.mp3",
+  "slow": "audio/tts/there_are_many_buildings_here_slow.mp3"
+ },
+ "There will be a big cake with twelve candles.": {
+  "s": "audio/tts/there_will_be_a_big_cake_with_twelve_candles.mp3",
+  "slow": "audio/tts/there_will_be_a_big_cake_with_twelve_candles_slow.mp3"
+ },
+ "They are both doctors.": {
+  "s": "audio/tts/they_are_both_doctors.mp3",
+  "slow": "audio/tts/they_are_both_doctors_slow.mp3"
+ },
+ "This is my ...": {
+  "s": "audio/tts/this_is_my.mp3",
+  "slow": "audio/tts/this_is_my_slow.mp3"
+ },
+ "This is my brother. He is a student.": {
+  "s": "audio/tts/this_is_my_brother_he_is_a_student.mp3",
+  "slow": "audio/tts/this_is_my_brother_he_is_a_student_slow.mp3"
+ },
+ "This is my father, and this is my mother.": {
+  "s": "audio/tts/this_is_my_father_and_this_is_my_mother.mp3",
+  "slow": "audio/tts/this_is_my_father_and_this_is_my_mother_slow.mp3"
+ },
+ "This is my new friend, Tom.": {
+  "s": "audio/tts/this_is_my_new_friend_tom.mp3",
+  "slow": "audio/tts/this_is_my_new_friend_tom_slow.mp3"
+ },
+ "This is my uncle.": {
+  "s": "audio/tts/this_is_my_uncle.mp3",
+  "slow": "audio/tts/this_is_my_uncle_slow.mp3"
+ },
+ "Thursday": {
+  "s": "audio/tts/thursday.mp3",
+  "slow": "audio/tts/thursday_slow.mp3"
+ },
+ "Tuesday": {
+  "s": "audio/tts/tuesday.mp3",
+  "slow": "audio/tts/tuesday_slow.mp3"
+ },
+ "We are a big and happy family.": {
+  "s": "audio/tts/we_are_a_big_and_happy_family.mp3",
+  "slow": "audio/tts/we_are_a_big_and_happy_family_slow.mp3"
+ },
+ "We are good friends now.": {
+  "s": "audio/tts/we_are_good_friends_now.mp3",
+  "slow": "audio/tts/we_are_good_friends_now_slow.mp3"
+ },
+ "We can tell stories in the English club.": {
+  "s": "audio/tts/we_can_tell_stories_in_the_english_club.mp3",
+  "slow": "audio/tts/we_can_tell_stories_in_the_english_club_slow.mp3"
+ },
+ "We have lunch in the dining hall.": {
+  "s": "audio/tts/we_have_lunch_in_the_dining_hall.mp3",
+  "slow": "audio/tts/we_have_lunch_in_the_dining_hall_slow.mp3"
+ },
+ "We have many subjects at school.": {
+  "s": "audio/tts/we_have_many_subjects_at_school.mp3",
+  "slow": "audio/tts/we_have_many_subjects_at_school_slow.mp3"
+ },
+ "We play games there after class.": {
+  "s": "audio/tts/we_play_games_there_after_class.mp3",
+  "slow": "audio/tts/we_play_games_there_after_class_slow.mp3"
+ },
+ "We will sing and play games together.": {
+  "s": "audio/tts/we_will_sing_and_play_games_together.mp3",
+  "slow": "audio/tts/we_will_sing_and_play_games_together_slow.mp3"
+ },
+ "Wednesday": {
+  "s": "audio/tts/wednesday.mp3",
+  "slow": "audio/tts/wednesday_slow.mp3"
+ },
+ "Welcome to ...": {
+  "s": "audio/tts/welcome_to.mp3",
+  "slow": "audio/tts/welcome_to_slow.mp3"
+ },
+ "Welcome to my school!": {
+  "s": "audio/tts/welcome_to_my_school.mp3",
+  "slow": "audio/tts/welcome_to_my_school_slow.mp3"
+ },
+ "What colour is it?": {
+  "s": "audio/tts/what_colour_is_it.mp3",
+  "slow": "audio/tts/what_colour_is_it_slow.mp3"
+ },
+ "What's this in English?": {
+  "s": "audio/tts/what_s_this_in_english.mp3",
+  "slow": "audio/tts/what_s_this_in_english_slow.mp3"
+ },
+ "What's your favourite subject?": {
+  "s": "audio/tts/what_s_your_favourite_subject.mp3",
+  "slow": "audio/tts/what_s_your_favourite_subject_slow.mp3"
+ },
+ "When is your birthday?": {
+  "s": "audio/tts/when_is_your_birthday.mp3",
+  "slow": "audio/tts/when_is_your_birthday_slow.mp3"
+ },
+ "Yellow is a warm colour.": {
+  "s": "audio/tts/yellow_is_a_warm_colour.mp3",
+  "slow": "audio/tts/yellow_is_a_warm_colour_slow.mp3"
+ },
+ "Yes. L-I, H-U-A.": {
+  "s": "audio/tts/yes_l_i_h_u_a.mp3",
+  "slow": "audio/tts/yes_l_i_h_u_a_slow.mp3"
+ },
+ "a": {
+  "s": "audio/tts/a.mp3",
+  "slow": "audio/tts/a_slow.mp3"
+ },
+ "about": {
+  "s": "audio/tts/about.mp3",
+  "slow": "audio/tts/about_slow.mp3"
+ },
+ "activity": {
+  "s": "audio/tts/activity.mp3",
+  "slow": "audio/tts/activity_slow.mp3"
+ },
+ "after": {
+  "s": "audio/tts/after.mp3",
+  "slow": "audio/tts/after_slow.mp3"
+ },
+ "after school": {
+  "s": "audio/tts/after_school.mp3",
+  "slow": "audio/tts/after_school_slow.mp3"
+ },
+ "afternoon": {
+  "s": "audio/tts/afternoon.mp3",
+  "slow": "audio/tts/afternoon_slow.mp3"
+ },
+ "age": {
+  "s": "audio/tts/age.mp3",
+  "slow": "audio/tts/age_slow.mp3"
+ },
+ "agree": {
+  "s": "audio/tts/agree.mp3",
+  "slow": "audio/tts/agree_slow.mp3"
+ },
+ "always": {
+  "s": "audio/tts/always.mp3",
+  "slow": "audio/tts/always_slow.mp3"
+ },
+ "am": {
+  "s": "audio/tts/am.mp3",
+  "slow": "audio/tts/am_slow.mp3"
+ },
+ "an": {
+  "s": "audio/tts/an.mp3",
+  "slow": "audio/tts/an_slow.mp3"
+ },
+ "and": {
+  "s": "audio/tts/and.mp3",
+  "slow": "audio/tts/and_slow.mp3"
+ },
+ "answer": {
+  "s": "audio/tts/answer.mp3",
+  "slow": "audio/tts/answer_slow.mp3"
+ },
+ "apple": {
+  "s": "audio/tts/apple.mp3",
+  "slow": "audio/tts/apple_slow.mp3"
+ },
+ "are": {
+  "s": "audio/tts/are.mp3",
+  "slow": "audio/tts/are_slow.mp3"
+ },
+ "arm": {
+  "s": "audio/tts/arm.mp3",
+  "slow": "audio/tts/arm_slow.mp3"
+ },
+ "art": {
+  "s": "audio/tts/art.mp3",
+  "slow": "audio/tts/art_slow.mp3"
+ },
+ "art room": {
+  "s": "audio/tts/art_room.mp3",
+  "slow": "audio/tts/art_room_slow.mp3"
+ },
+ "aunt": {
+  "s": "audio/tts/aunt.mp3",
+  "slow": "audio/tts/aunt_slow.mp3"
+ },
+ "autumn": {
+  "s": "audio/tts/autumn.mp3",
+  "slow": "audio/tts/autumn_slow.mp3"
+ },
+ "baby": {
+  "s": "audio/tts/baby.mp3",
+  "slow": "audio/tts/baby_slow.mp3"
+ },
+ "back": {
+  "s": "audio/tts/back.mp3",
+  "slow": "audio/tts/back_slow.mp3"
+ },
+ "bad": {
+  "s": "audio/tts/bad.mp3",
+  "slow": "audio/tts/bad_slow.mp3"
+ },
+ "bag": {
+  "s": "audio/tts/bag.mp3",
+  "slow": "audio/tts/bag_slow.mp3"
+ },
+ "bags": {
+  "s": "audio/tts/bags.mp3",
+  "slow": "audio/tts/bags_slow.mp3"
+ },
+ "ball": {
+  "s": "audio/tts/ball.mp3",
+  "slow": "audio/tts/ball_slow.mp3"
+ },
+ "balloon": {
+  "s": "audio/tts/balloon.mp3",
+  "slow": "audio/tts/balloon_slow.mp3"
+ },
+ "banana": {
+  "s": "audio/tts/banana.mp3",
+  "slow": "audio/tts/banana_slow.mp3"
+ },
+ "bank": {
+  "s": "audio/tts/bank.mp3",
+  "slow": "audio/tts/bank_slow.mp3"
+ },
+ "basketball": {
+  "s": "audio/tts/basketball.mp3",
+  "slow": "audio/tts/basketball_slow.mp3"
+ },
+ "be good at": {
+  "s": "audio/tts/be_good_at.mp3",
+  "slow": "audio/tts/be_good_at_slow.mp3"
+ },
+ "bear": {
+  "s": "audio/tts/bear.mp3",
+  "slow": "audio/tts/bear_slow.mp3"
+ },
+ "beautiful": {
+  "s": "audio/tts/beautiful.mp3",
+  "slow": "audio/tts/beautiful_slow.mp3"
+ },
+ "beautifully": {
+  "s": "audio/tts/beautifully.mp3",
+  "slow": "audio/tts/beautifully_slow.mp3"
+ },
+ "beauty": {
+  "s": "audio/tts/beauty.mp3",
+  "slow": "audio/tts/beauty_slow.mp3"
+ },
+ "because": {
+  "s": "audio/tts/because.mp3",
+  "slow": "audio/tts/because_slow.mp3"
+ },
+ "bed": {
+  "s": "audio/tts/bed.mp3",
+  "slow": "audio/tts/bed_slow.mp3"
+ },
+ "beds": {
+  "s": "audio/tts/beds.mp3",
+  "slow": "audio/tts/beds_slow.mp3"
+ },
+ "before": {
+  "s": "audio/tts/before.mp3",
+  "slow": "audio/tts/before_slow.mp3"
+ },
+ "behind": {
+  "s": "audio/tts/behind.mp3",
+  "slow": "audio/tts/behind_slow.mp3"
+ },
+ "between": {
+  "s": "audio/tts/between.mp3",
+  "slow": "audio/tts/between_slow.mp3"
+ },
+ "big": {
+  "s": "audio/tts/big.mp3",
+  "slow": "audio/tts/big_slow.mp3"
+ },
+ "bike": {
+  "s": "audio/tts/bike.mp3",
+  "slow": "audio/tts/bike_slow.mp3"
+ },
+ "bird": {
+  "s": "audio/tts/bird.mp3",
+  "slow": "audio/tts/bird_slow.mp3"
+ },
+ "birth": {
+  "s": "audio/tts/birth.mp3",
+  "slow": "audio/tts/birth_slow.mp3"
+ },
+ "birthday": {
+  "s": "audio/tts/birthday.mp3",
+  "slow": "audio/tts/birthday_slow.mp3"
+ },
+ "black": {
+  "s": "audio/tts/black.mp3",
+  "slow": "audio/tts/black_slow.mp3"
+ },
+ "blackboard": {
+  "s": "audio/tts/blackboard.mp3",
+  "slow": "audio/tts/blackboard_slow.mp3"
+ },
+ "blue": {
+  "s": "audio/tts/blue.mp3",
+  "slow": "audio/tts/blue_slow.mp3"
+ },
+ "boat": {
+  "s": "audio/tts/boat.mp3",
+  "slow": "audio/tts/boat_slow.mp3"
+ },
+ "book": {
+  "s": "audio/tts/book.mp3",
+  "slow": "audio/tts/book_slow.mp3"
+ },
+ "books": {
+  "s": "audio/tts/books.mp3",
+  "slow": "audio/tts/books_slow.mp3"
+ },
+ "boring": {
+  "s": "audio/tts/boring.mp3",
+  "slow": "audio/tts/boring_slow.mp3"
+ },
+ "box": {
+  "s": "audio/tts/box.mp3",
+  "slow": "audio/tts/box_slow.mp3"
+ },
+ "boy": {
+  "s": "audio/tts/boy.mp3",
+  "slow": "audio/tts/boy_slow.mp3"
+ },
+ "bread": {
+  "s": "audio/tts/bread.mp3",
+  "slow": "audio/tts/bread_slow.mp3"
+ },
+ "breakfast": {
+  "s": "audio/tts/breakfast.mp3",
+  "slow": "audio/tts/breakfast_slow.mp3"
+ },
+ "brother": {
+  "s": "audio/tts/brother.mp3",
+  "slow": "audio/tts/brother_slow.mp3"
+ },
+ "brown": {
+  "s": "audio/tts/brown.mp3",
+  "slow": "audio/tts/brown_slow.mp3"
+ },
+ "brush teeth": {
+  "s": "audio/tts/brush_teeth.mp3",
+  "slow": "audio/tts/brush_teeth_slow.mp3"
+ },
+ "bug": {
+  "s": "audio/tts/bug.mp3",
+  "slow": "audio/tts/bug_slow.mp3"
+ },
+ "build": {
+  "s": "audio/tts/build.mp3",
+  "slow": "audio/tts/build_slow.mp3"
+ },
+ "builder": {
+  "s": "audio/tts/builder.mp3",
+  "slow": "audio/tts/builder_slow.mp3"
+ },
+ "building": {
+  "s": "audio/tts/building.mp3",
+  "slow": "audio/tts/building_slow.mp3"
+ },
+ "bus": {
+  "s": "audio/tts/bus.mp3",
+  "slow": "audio/tts/bus_slow.mp3"
+ },
+ "buses": {
+  "s": "audio/tts/buses.mp3",
+  "slow": "audio/tts/buses_slow.mp3"
+ },
+ "busy": {
+  "s": "audio/tts/busy.mp3",
+  "slow": "audio/tts/busy_slow.mp3"
+ },
+ "but": {
+  "s": "audio/tts/but.mp3",
+  "slow": "audio/tts/but_slow.mp3"
+ },
+ "buy": {
+  "s": "audio/tts/buy.mp3",
+  "slow": "audio/tts/buy_slow.mp3"
+ },
+ "bye": {
+  "s": "audio/tts/bye.mp3",
+  "slow": "audio/tts/bye_slow.mp3"
+ },
+ "cake": {
+  "s": "audio/tts/cake.mp3",
+  "slow": "audio/tts/cake_slow.mp3"
+ },
+ "can": {
+  "s": "audio/tts/can.mp3",
+  "slow": "audio/tts/can_slow.mp3"
+ },
+ "candle": {
+  "s": "audio/tts/candle.mp3",
+  "slow": "audio/tts/candle_slow.mp3"
+ },
+ "cap": {
+  "s": "audio/tts/cap.mp3",
+  "slow": "audio/tts/cap_slow.mp3"
+ },
+ "car": {
+  "s": "audio/tts/car.mp3",
+  "slow": "audio/tts/car_slow.mp3"
+ },
+ "card": {
+  "s": "audio/tts/card.mp3",
+  "slow": "audio/tts/card_slow.mp3"
+ },
+ "care": {
+  "s": "audio/tts/care.mp3",
+  "slow": "audio/tts/care_slow.mp3"
+ },
+ "careful": {
+  "s": "audio/tts/careful.mp3",
+  "slow": "audio/tts/careful_slow.mp3"
+ },
+ "carefully": {
+  "s": "audio/tts/carefully.mp3",
+  "slow": "audio/tts/carefully_slow.mp3"
+ },
+ "careless": {
+  "s": "audio/tts/careless.mp3",
+  "slow": "audio/tts/careless_slow.mp3"
+ },
+ "cat": {
+  "s": "audio/tts/cat.mp3",
+  "slow": "audio/tts/cat_slow.mp3"
+ },
+ "cats": {
+  "s": "audio/tts/cats.mp3",
+  "slow": "audio/tts/cats_slow.mp3"
+ },
+ "celebrate": {
+  "s": "audio/tts/celebrate.mp3",
+  "slow": "audio/tts/celebrate_slow.mp3"
+ },
+ "chair": {
+  "s": "audio/tts/chair.mp3",
+  "slow": "audio/tts/chair_slow.mp3"
+ },
+ "cheap": {
+  "s": "audio/tts/cheap.mp3",
+  "slow": "audio/tts/cheap_slow.mp3"
+ },
+ "chess": {
+  "s": "audio/tts/chess.mp3",
+  "slow": "audio/tts/chess_slow.mp3"
+ },
+ "chicken": {
+  "s": "audio/tts/chicken.mp3",
+  "slow": "audio/tts/chicken_slow.mp3"
+ },
+ "child": {
+  "s": "audio/tts/child.mp3",
+  "slow": "audio/tts/child_slow.mp3"
+ },
+ "children": {
+  "s": "audio/tts/children.mp3",
+  "slow": "audio/tts/children_slow.mp3"
+ },
+ "city": {
+  "s": "audio/tts/city.mp3",
+  "slow": "audio/tts/city_slow.mp3"
+ },
+ "class": {
+  "s": "audio/tts/class.mp3",
+  "slow": "audio/tts/class_slow.mp3"
+ },
+ "classmate": {
+  "s": "audio/tts/classmate.mp3",
+  "slow": "audio/tts/classmate_slow.mp3"
+ },
+ "classroom": {
+  "s": "audio/tts/classroom.mp3",
+  "slow": "audio/tts/classroom_slow.mp3"
+ },
+ "clean": {
+  "s": "audio/tts/clean.mp3",
+  "slow": "audio/tts/clean_slow.mp3"
+ },
+ "clever": {
+  "s": "audio/tts/clever.mp3",
+  "slow": "audio/tts/clever_slow.mp3"
+ },
+ "climb": {
+  "s": "audio/tts/climb.mp3",
+  "slow": "audio/tts/climb_slow.mp3"
+ },
+ "cloudy": {
+  "s": "audio/tts/cloudy.mp3",
+  "slow": "audio/tts/cloudy_slow.mp3"
+ },
+ "club": {
+  "s": "audio/tts/club.mp3",
+  "slow": "audio/tts/club_slow.mp3"
+ },
+ "coat": {
+  "s": "audio/tts/coat.mp3",
+  "slow": "audio/tts/coat_slow.mp3"
+ },
+ "cold": {
+  "s": "audio/tts/cold.mp3",
+  "slow": "audio/tts/cold_slow.mp3"
+ },
+ "colour": {
+  "s": "audio/tts/colour.mp3",
+  "slow": "audio/tts/colour_slow.mp3"
+ },
+ "colourful": {
+  "s": "audio/tts/colourful.mp3",
+  "slow": "audio/tts/colourful_slow.mp3"
+ },
+ "colourless": {
+  "s": "audio/tts/colourless.mp3",
+  "slow": "audio/tts/colourless_slow.mp3"
+ },
+ "come": {
+  "s": "audio/tts/come.mp3",
+  "slow": "audio/tts/come_slow.mp3"
+ },
+ "come from": {
+  "s": "audio/tts/come_from.mp3",
+  "slow": "audio/tts/come_from_slow.mp3"
+ },
+ "computer": {
+  "s": "audio/tts/computer.mp3",
+  "slow": "audio/tts/computer_slow.mp3"
+ },
+ "computer room": {
+  "s": "audio/tts/computer_room.mp3",
+  "slow": "audio/tts/computer_room_slow.mp3"
+ },
+ "cook": {
+  "s": "audio/tts/cook.mp3",
+  "slow": "audio/tts/cook_slow.mp3"
+ },
+ "cousin": {
+  "s": "audio/tts/cousin.mp3",
+  "slow": "audio/tts/cousin_slow.mp3"
+ },
+ "cow": {
+  "s": "audio/tts/cow.mp3",
+  "slow": "audio/tts/cow_slow.mp3"
+ },
+ "cup": {
+  "s": "audio/tts/cup.mp3",
+  "slow": "audio/tts/cup_slow.mp3"
+ },
+ "cut": {
+  "s": "audio/tts/cut.mp3",
+  "slow": "audio/tts/cut_slow.mp3"
+ },
+ "cute": {
+  "s": "audio/tts/cute.mp3",
+  "slow": "audio/tts/cute_slow.mp3"
+ },
+ "dad": {
+  "s": "audio/tts/dad.mp3",
+  "slow": "audio/tts/dad_slow.mp3"
+ },
+ "dance": {
+  "s": "audio/tts/dance.mp3",
+  "slow": "audio/tts/dance_slow.mp3"
+ },
+ "dancer": {
+  "s": "audio/tts/dancer.mp3",
+  "slow": "audio/tts/dancer_slow.mp3"
+ },
+ "date": {
+  "s": "audio/tts/date.mp3",
+  "slow": "audio/tts/date_slow.mp3"
+ },
+ "daughter": {
+  "s": "audio/tts/daughter.mp3",
+  "slow": "audio/tts/daughter_slow.mp3"
+ },
+ "day": {
+  "s": "audio/tts/day.mp3",
+  "slow": "audio/tts/day_slow.mp3"
+ },
+ "delicious": {
+  "s": "audio/tts/delicious.mp3",
+  "slow": "audio/tts/delicious_slow.mp3"
+ },
+ "desk": {
+  "s": "audio/tts/desk.mp3",
+  "slow": "audio/tts/desk_slow.mp3"
+ },
+ "dict": {
+  "s": "audio/tts/dict.mp3",
+  "slow": "audio/tts/dict_slow.mp3"
+ },
+ "dictionary": {
+  "s": "audio/tts/dictionary.mp3",
+  "slow": "audio/tts/dictionary_slow.mp3"
+ },
+ "different": {
+  "s": "audio/tts/different.mp3",
+  "slow": "audio/tts/different_slow.mp3"
+ },
+ "difficult": {
+  "s": "audio/tts/difficult.mp3",
+  "slow": "audio/tts/difficult_slow.mp3"
+ },
+ "dining": {
+  "s": "audio/tts/dining.mp3",
+  "slow": "audio/tts/dining_slow.mp3"
+ },
+ "dining hall": {
+  "s": "audio/tts/dining_hall.mp3",
+  "slow": "audio/tts/dining_hall_slow.mp3"
+ },
+ "dinner": {
+  "s": "audio/tts/dinner.mp3",
+  "slow": "audio/tts/dinner_slow.mp3"
+ },
+ "disagree": {
+  "s": "audio/tts/disagree.mp3",
+  "slow": "audio/tts/disagree_slow.mp3"
+ },
+ "dislike": {
+  "s": "audio/tts/dislike.mp3",
+  "slow": "audio/tts/dislike_slow.mp3"
+ },
+ "do": {
+  "s": "audio/tts/do.mp3",
+  "slow": "audio/tts/do_slow.mp3"
+ },
+ "do homework": {
+  "s": "audio/tts/do_homework.mp3",
+  "slow": "audio/tts/do_homework_slow.mp3"
+ },
+ "do sports": {
+  "s": "audio/tts/do_sports.mp3",
+  "slow": "audio/tts/do_sports_slow.mp3"
+ },
+ "doctor": {
+  "s": "audio/tts/doctor.mp3",
+  "slow": "audio/tts/doctor_slow.mp3"
+ },
+ "dog": {
+  "s": "audio/tts/dog.mp3",
+  "slow": "audio/tts/dog_slow.mp3"
+ },
+ "door": {
+  "s": "audio/tts/door.mp3",
+  "slow": "audio/tts/door_slow.mp3"
+ },
+ "draw": {
+  "s": "audio/tts/draw.mp3",
+  "slow": "audio/tts/draw_slow.mp3"
+ },
+ "drawer": {
+  "s": "audio/tts/drawer.mp3",
+  "slow": "audio/tts/drawer_slow.mp3"
+ },
+ "dream": {
+  "s": "audio/tts/dream.mp3",
+  "slow": "audio/tts/dream_slow.mp3"
+ },
+ "dress": {
+  "s": "audio/tts/dress.mp3",
+  "slow": "audio/tts/dress_slow.mp3"
+ },
+ "drink": {
+  "s": "audio/tts/drink.mp3",
+  "slow": "audio/tts/drink_slow.mp3"
+ },
+ "driver": {
+  "s": "audio/tts/driver.mp3",
+  "slow": "audio/tts/driver_slow.mp3"
+ },
+ "drum": {
+  "s": "audio/tts/drum.mp3",
+  "slow": "audio/tts/drum_slow.mp3"
+ },
+ "duck": {
+  "s": "audio/tts/duck.mp3",
+  "slow": "audio/tts/duck_slow.mp3"
+ },
+ "e-mail": {
+  "s": "audio/tts/e_mail.mp3",
+  "slow": "audio/tts/e_mail_slow.mp3"
+ },
+ "e: \"⏰\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"⚽\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"✅\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"✋\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"✏️\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"✨\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"❌\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"➗\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🌈\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🌍\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🌏\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🌱\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🌷\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🌿\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🍋\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🍎\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🍴\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🎒\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🎙️\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🎵\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🏃\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🏅\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🏛️\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🏠\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🏢\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🏫\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🏺\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"👎\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"👑\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"👝\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"👤\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"👦\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"👧\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"👨\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"👩‍🏫\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"👫\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"👴\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"👷\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"💞\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"💡\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"💧\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"💪\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"📅\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"📚\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"📝\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🔁\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🔚\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🔢\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🔨\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🔬\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🖌️\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🖤\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🗑️\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🗣️\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"😊\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"😞\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"😠\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"😢\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🙋\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🚪\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🚶\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🛏️\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🤍\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🤦\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🤲\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🥣\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🧑‍🏫\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🧒\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🧪\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🩰\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🩱\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🪜\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "e: \"🫥\" }": {
+  "s": "audio/tts/e.mp3",
+  "slow": "audio/tts/e_slow.mp3"
+ },
+ "ear": {
+  "s": "audio/tts/ear.mp3",
+  "slow": "audio/tts/ear_slow.mp3"
+ },
+ "early": {
+  "s": "audio/tts/early.mp3",
+  "slow": "audio/tts/early_slow.mp3"
+ },
+ "easy": {
+  "s": "audio/tts/easy.mp3",
+  "slow": "audio/tts/easy_slow.mp3"
+ },
+ "eat": {
+  "s": "audio/tts/eat.mp3",
+  "slow": "audio/tts/eat_slow.mp3"
+ },
+ "egg": {
+  "s": "audio/tts/egg.mp3",
+  "slow": "audio/tts/egg_slow.mp3"
+ },
+ "eight": {
+  "s": "audio/tts/eight.mp3",
+  "slow": "audio/tts/eight_slow.mp3"
+ },
+ "elephant": {
+  "s": "audio/tts/elephant.mp3",
+  "slow": "audio/tts/elephant_slow.mp3"
+ },
+ "eleven": {
+  "s": "audio/tts/eleven.mp3",
+  "slow": "audio/tts/eleven_slow.mp3"
+ },
+ "end": {
+  "s": "audio/tts/end.mp3",
+  "slow": "audio/tts/end_slow.mp3"
+ },
+ "enjoy": {
+  "s": "audio/tts/enjoy.mp3",
+  "slow": "audio/tts/enjoy_slow.mp3"
+ },
+ "erase": {
+  "s": "audio/tts/erase.mp3",
+  "slow": "audio/tts/erase_slow.mp3"
+ },
+ "eraser": {
+  "s": "audio/tts/eraser.mp3",
+  "slow": "audio/tts/eraser_slow.mp3"
+ },
+ "evening": {
+  "s": "audio/tts/evening.mp3",
+  "slow": "audio/tts/evening_slow.mp3"
+ },
+ "everyone": {
+  "s": "audio/tts/everyone.mp3",
+  "slow": "audio/tts/everyone_slow.mp3"
+ },
+ "exam": {
+  "s": "audio/tts/exam.mp3",
+  "slow": "audio/tts/exam_slow.mp3"
+ },
+ "exciting": {
+  "s": "audio/tts/exciting.mp3",
+  "slow": "audio/tts/exciting_slow.mp3"
+ },
+ "eye": {
+  "s": "audio/tts/eye.mp3",
+  "slow": "audio/tts/eye_slow.mp3"
+ },
+ "face": {
+  "s": "audio/tts/face.mp3",
+  "slow": "audio/tts/face_slow.mp3"
+ },
+ "family": {
+  "s": "audio/tts/family.mp3",
+  "slow": "audio/tts/family_slow.mp3"
+ },
+ "family photo": {
+  "s": "audio/tts/family_photo.mp3",
+  "slow": "audio/tts/family_photo_slow.mp3"
+ },
+ "far": {
+  "s": "audio/tts/far.mp3",
+  "slow": "audio/tts/far_slow.mp3"
+ },
+ "farmer": {
+  "s": "audio/tts/farmer.mp3",
+  "slow": "audio/tts/farmer_slow.mp3"
+ },
+ "fast": {
+  "s": "audio/tts/fast.mp3",
+  "slow": "audio/tts/fast_slow.mp3"
+ },
+ "fat": {
+  "s": "audio/tts/fat.mp3",
+  "slow": "audio/tts/fat_slow.mp3"
+ },
+ "father": {
+  "s": "audio/tts/father.mp3",
+  "slow": "audio/tts/father_slow.mp3"
+ },
+ "favourite": {
+  "s": "audio/tts/favourite.mp3",
+  "slow": "audio/tts/favourite_slow.mp3"
+ },
+ "film": {
+  "s": "audio/tts/film.mp3",
+  "slow": "audio/tts/film_slow.mp3"
+ },
+ "find": {
+  "s": "audio/tts/find.mp3",
+  "slow": "audio/tts/find_slow.mp3"
+ },
+ "fine": {
+  "s": "audio/tts/fine.mp3",
+  "slow": "audio/tts/fine_slow.mp3"
+ },
+ "first": {
+  "s": "audio/tts/first.mp3",
+  "slow": "audio/tts/first_slow.mp3"
+ },
+ "first name": {
+  "s": "audio/tts/first_name.mp3",
+  "slow": "audio/tts/first_name_slow.mp3"
+ },
+ "fish": {
+  "s": "audio/tts/fish.mp3",
+  "slow": "audio/tts/fish_slow.mp3"
+ },
+ "five": {
+  "s": "audio/tts/five.mp3",
+  "slow": "audio/tts/five_slow.mp3"
+ },
+ "floor": {
+  "s": "audio/tts/floor.mp3",
+  "slow": "audio/tts/floor_slow.mp3"
+ },
+ "flower": {
+  "s": "audio/tts/flower.mp3",
+  "slow": "audio/tts/flower_slow.mp3"
+ },
+ "fly": {
+  "s": "audio/tts/fly.mp3",
+  "slow": "audio/tts/fly_slow.mp3"
+ },
+ "food": {
+  "s": "audio/tts/food.mp3",
+  "slow": "audio/tts/food_slow.mp3"
+ },
+ "fool": {
+  "s": "audio/tts/fool.mp3",
+  "slow": "audio/tts/fool_slow.mp3"
+ },
+ "foot": {
+  "s": "audio/tts/foot.mp3",
+  "slow": "audio/tts/foot_slow.mp3"
+ },
+ "football": {
+  "s": "audio/tts/football.mp3",
+  "slow": "audio/tts/football_slow.mp3"
+ },
+ "four": {
+  "s": "audio/tts/four.mp3",
+  "slow": "audio/tts/four_slow.mp3"
+ },
+ "free": {
+  "s": "audio/tts/free.mp3",
+  "slow": "audio/tts/free_slow.mp3"
+ },
+ "friend": {
+  "s": "audio/tts/friend.mp3",
+  "slow": "audio/tts/friend_slow.mp3"
+ },
+ "friendly": {
+  "s": "audio/tts/friendly.mp3",
+  "slow": "audio/tts/friendly_slow.mp3"
+ },
+ "friendship": {
+  "s": "audio/tts/friendship.mp3",
+  "slow": "audio/tts/friendship_slow.mp3"
+ },
+ "full": {
+  "s": "audio/tts/full.mp3",
+  "slow": "audio/tts/full_slow.mp3"
+ },
+ "fun": {
+  "s": "audio/tts/fun.mp3",
+  "slow": "audio/tts/fun_slow.mp3"
+ },
+ "funny": {
+  "s": "audio/tts/funny.mp3",
+  "slow": "audio/tts/funny_slow.mp3"
+ },
+ "game": {
+  "s": "audio/tts/game.mp3",
+  "slow": "audio/tts/game_slow.mp3"
+ },
+ "garden": {
+  "s": "audio/tts/garden.mp3",
+  "slow": "audio/tts/garden_slow.mp3"
+ },
+ "gate": {
+  "s": "audio/tts/gate.mp3",
+  "slow": "audio/tts/gate_slow.mp3"
+ },
+ "geo": {
+  "s": "audio/tts/geo.mp3",
+  "slow": "audio/tts/geo_slow.mp3"
+ },
+ "geography": {
+  "s": "audio/tts/geography.mp3",
+  "slow": "audio/tts/geography_slow.mp3"
+ },
+ "get up": {
+  "s": "audio/tts/get_up.mp3",
+  "slow": "audio/tts/get_up_slow.mp3"
+ },
+ "giant": {
+  "s": "audio/tts/giant.mp3",
+  "slow": "audio/tts/giant_slow.mp3"
+ },
+ "gift": {
+  "s": "audio/tts/gift.mp3",
+  "slow": "audio/tts/gift_slow.mp3"
+ },
+ "girl": {
+  "s": "audio/tts/girl.mp3",
+  "slow": "audio/tts/girl_slow.mp3"
+ },
+ "glad": {
+  "s": "audio/tts/glad.mp3",
+  "slow": "audio/tts/glad_slow.mp3"
+ },
+ "go": {
+  "s": "audio/tts/go.mp3",
+  "slow": "audio/tts/go_slow.mp3"
+ },
+ "go home": {
+  "s": "audio/tts/go_home.mp3",
+  "slow": "audio/tts/go_home_slow.mp3"
+ },
+ "go to bed": {
+  "s": "audio/tts/go_to_bed.mp3",
+  "slow": "audio/tts/go_to_bed_slow.mp3"
+ },
+ "go to school": {
+  "s": "audio/tts/go_to_school.mp3",
+  "slow": "audio/tts/go_to_school_slow.mp3"
+ },
+ "go to sleep": {
+  "s": "audio/tts/go_to_sleep.mp3",
+  "slow": "audio/tts/go_to_sleep_slow.mp3"
+ },
+ "good": {
+  "s": "audio/tts/good.mp3",
+  "slow": "audio/tts/good_slow.mp3"
+ },
+ "goodbye": {
+  "s": "audio/tts/goodbye.mp3",
+  "slow": "audio/tts/goodbye_slow.mp3"
+ },
+ "grade": {
+  "s": "audio/tts/grade.mp3",
+  "slow": "audio/tts/grade_slow.mp3"
+ },
+ "grand": {
+  "s": "audio/tts/grand.mp3",
+  "slow": "audio/tts/grand_slow.mp3"
+ },
+ "grandfather": {
+  "s": "audio/tts/grandfather.mp3",
+  "slow": "audio/tts/grandfather_slow.mp3"
+ },
+ "grandmother": {
+  "s": "audio/tts/grandmother.mp3",
+  "slow": "audio/tts/grandmother_slow.mp3"
+ },
+ "grandparent": {
+  "s": "audio/tts/grandparent.mp3",
+  "slow": "audio/tts/grandparent_slow.mp3"
+ },
+ "grape": {
+  "s": "audio/tts/grape.mp3",
+  "slow": "audio/tts/grape_slow.mp3"
+ },
+ "graphy": {
+  "s": "audio/tts/graphy.mp3",
+  "slow": "audio/tts/graphy_slow.mp3"
+ },
+ "green": {
+  "s": "audio/tts/green.mp3",
+  "slow": "audio/tts/green_slow.mp3"
+ },
+ "grey": {
+  "s": "audio/tts/grey.mp3",
+  "slow": "audio/tts/grey_slow.mp3"
+ },
+ "ground": {
+  "s": "audio/tts/ground.mp3",
+  "slow": "audio/tts/ground_slow.mp3"
+ },
+ "guitar": {
+  "s": "audio/tts/guitar.mp3",
+  "slow": "audio/tts/guitar_slow.mp3"
+ },
+ "gym": {
+  "s": "audio/tts/gym.mp3",
+  "slow": "audio/tts/gym_slow.mp3"
+ },
+ "habit": {
+  "s": "audio/tts/habit.mp3",
+  "slow": "audio/tts/habit_slow.mp3"
+ },
+ "hair": {
+  "s": "audio/tts/hair.mp3",
+  "slow": "audio/tts/hair_slow.mp3"
+ },
+ "half": {
+  "s": "audio/tts/half.mp3",
+  "slow": "audio/tts/half_slow.mp3"
+ },
+ "half past seven": {
+  "s": "audio/tts/half_past_seven.mp3",
+  "slow": "audio/tts/half_past_seven_slow.mp3"
+ },
+ "hall": {
+  "s": "audio/tts/hall.mp3",
+  "slow": "audio/tts/hall_slow.mp3"
+ },
+ "hamburger": {
+  "s": "audio/tts/hamburger.mp3",
+  "slow": "audio/tts/hamburger_slow.mp3"
+ },
+ "hand": {
+  "s": "audio/tts/hand.mp3",
+  "slow": "audio/tts/hand_slow.mp3"
+ },
+ "hands": {
+  "s": "audio/tts/hands.mp3",
+  "slow": "audio/tts/hands_slow.mp3"
+ },
+ "happy": {
+  "s": "audio/tts/happy.mp3",
+  "slow": "audio/tts/happy_slow.mp3"
+ },
+ "hat": {
+  "s": "audio/tts/hat.mp3",
+  "slow": "audio/tts/hat_slow.mp3"
+ },
+ "hats": {
+  "s": "audio/tts/hats.mp3",
+  "slow": "audio/tts/hats_slow.mp3"
+ },
+ "have breakfast": {
+  "s": "audio/tts/have_breakfast.mp3",
+  "slow": "audio/tts/have_breakfast_slow.mp3"
+ },
+ "have dinner": {
+  "s": "audio/tts/have_dinner.mp3",
+  "slow": "audio/tts/have_dinner_slow.mp3"
+ },
+ "have lunch": {
+  "s": "audio/tts/have_lunch.mp3",
+  "slow": "audio/tts/have_lunch_slow.mp3"
+ },
+ "he": {
+  "s": "audio/tts/he.mp3",
+  "slow": "audio/tts/he_slow.mp3"
+ },
+ "head": {
+  "s": "audio/tts/head.mp3",
+  "slow": "audio/tts/head_slow.mp3"
+ },
+ "healthy": {
+  "s": "audio/tts/healthy.mp3",
+  "slow": "audio/tts/healthy_slow.mp3"
+ },
+ "hello": {
+  "s": "audio/tts/hello.mp3",
+  "slow": "audio/tts/hello_slow.mp3"
+ },
+ "help": {
+  "s": "audio/tts/help.mp3",
+  "slow": "audio/tts/help_slow.mp3"
+ },
+ "helpful": {
+  "s": "audio/tts/helpful.mp3",
+  "slow": "audio/tts/helpful_slow.mp3"
+ },
+ "helpless": {
+  "s": "audio/tts/helpless.mp3",
+  "slow": "audio/tts/helpless_slow.mp3"
+ },
+ "her": {
+  "s": "audio/tts/her.mp3",
+  "slow": "audio/tts/her_slow.mp3"
+ },
+ "here": {
+  "s": "audio/tts/here.mp3",
+  "slow": "audio/tts/here_slow.mp3"
+ },
+ "hi": {
+  "s": "audio/tts/hi.mp3",
+  "slow": "audio/tts/hi_slow.mp3"
+ },
+ "history": {
+  "s": "audio/tts/history.mp3",
+  "slow": "audio/tts/history_slow.mp3"
+ },
+ "hobby": {
+  "s": "audio/tts/hobby.mp3",
+  "slow": "audio/tts/hobby_slow.mp3"
+ },
+ "home": {
+  "s": "audio/tts/home.mp3",
+  "slow": "audio/tts/home_slow.mp3"
+ },
+ "homework": {
+  "s": "audio/tts/homework.mp3",
+  "slow": "audio/tts/homework_slow.mp3"
+ },
+ "horse": {
+  "s": "audio/tts/horse.mp3",
+  "slow": "audio/tts/horse_slow.mp3"
+ },
+ "hospital": {
+  "s": "audio/tts/hospital.mp3",
+  "slow": "audio/tts/hospital_slow.mp3"
+ },
+ "hot": {
+  "s": "audio/tts/hot.mp3",
+  "slow": "audio/tts/hot_slow.mp3"
+ },
+ "hour": {
+  "s": "audio/tts/hour.mp3",
+  "slow": "audio/tts/hour_slow.mp3"
+ },
+ "house": {
+  "s": "audio/tts/house.mp3",
+  "slow": "audio/tts/house_slow.mp3"
+ },
+ "how": {
+  "s": "audio/tts/how.mp3",
+  "slow": "audio/tts/how_slow.mp3"
+ },
+ "hundred": {
+  "s": "audio/tts/hundred.mp3",
+  "slow": "audio/tts/hundred_slow.mp3"
+ },
+ "hungry": {
+  "s": "audio/tts/hungry.mp3",
+  "slow": "audio/tts/hungry_slow.mp3"
+ },
+ "ice cream": {
+  "s": "audio/tts/ice_cream.mp3",
+  "slow": "audio/tts/ice_cream_slow.mp3"
+ },
+ "idea": {
+  "s": "audio/tts/idea.mp3",
+  "slow": "audio/tts/idea_slow.mp3"
+ },
+ "if": {
+  "s": "audio/tts/if.mp3",
+  "slow": "audio/tts/if_slow.mp3"
+ },
+ "important": {
+  "s": "audio/tts/important.mp3",
+  "slow": "audio/tts/important_slow.mp3"
+ },
+ "in": {
+  "s": "audio/tts/in.mp3",
+  "slow": "audio/tts/in_slow.mp3"
+ },
+ "in front of": {
+  "s": "audio/tts/in_front_of.mp3",
+  "slow": "audio/tts/in_front_of_slow.mp3"
+ },
+ "information": {
+  "s": "audio/tts/information.mp3",
+  "slow": "audio/tts/information_slow.mp3"
+ },
+ "interested": {
+  "s": "audio/tts/interested.mp3",
+  "slow": "audio/tts/interested_slow.mp3"
+ },
+ "interesting": {
+  "s": "audio/tts/interesting.mp3",
+  "slow": "audio/tts/interesting_slow.mp3"
+ },
+ "introduce": {
+  "s": "audio/tts/introduce.mp3",
+  "slow": "audio/tts/introduce_slow.mp3"
+ },
+ "invite": {
+  "s": "audio/tts/invite.mp3",
+  "slow": "audio/tts/invite_slow.mp3"
+ },
+ "ipa: \"/bluː/": {
+  "s": "audio/tts/ipa_blu.mp3",
+  "slow": "audio/tts/ipa_blu_slow.mp3"
+ },
+ "ipa: \"/blæk/": {
+  "s": "audio/tts/ipa_bl_k.mp3",
+  "slow": "audio/tts/ipa_bl_k_slow.mp3"
+ },
+ "ipa: \"/bæɡ/": {
+  "s": "audio/tts/ipa_b.mp3",
+  "slow": "audio/tts/ipa_b_slow.mp3"
+ },
+ "ipa: \"/bɜːθ/": {
+  "s": "audio/tts/ipa_b.mp3",
+  "slow": "audio/tts/ipa_b_slow.mp3"
+ },
+ "ipa: \"/deɪ/": {
+  "s": "audio/tts/ipa_de.mp3",
+  "slow": "audio/tts/ipa_de_slow.mp3"
+ },
+ "ipa: \"/duː ˈhəʊmwɜːk/": {
+  "s": "audio/tts/ipa_du_h_mw_k.mp3",
+  "slow": "audio/tts/ipa_du_h_mw_k_slow.mp3"
+ },
+ "ipa: \"/dɪkt/": {
+  "s": "audio/tts/ipa_d_kt.mp3",
+  "slow": "audio/tts/ipa_d_kt_slow.mp3"
+ },
+ "ipa: \"/dɪsˈlaɪk/": {
+  "s": "audio/tts/ipa_d_s_la_k.mp3",
+  "slow": "audio/tts/ipa_d_s_la_k_slow.mp3"
+ },
+ "ipa: \"/dʒiˈɒɡrəfi/": {
+  "s": "audio/tts/ipa_d_i_r_fi.mp3",
+  "slow": "audio/tts/ipa_d_i_r_fi_slow.mp3"
+ },
+ "ipa: \"/end/": {
+  "s": "audio/tts/ipa_end.mp3",
+  "slow": "audio/tts/ipa_end_slow.mp3"
+ },
+ "ipa: \"/flɔː/": {
+  "s": "audio/tts/ipa_fl.mp3",
+  "slow": "audio/tts/ipa_fl_slow.mp3"
+ },
+ "ipa: \"/hæv ˈbrekfəst/": {
+  "s": "audio/tts/ipa_h_v_brekf_st.mp3",
+  "slow": "audio/tts/ipa_h_v_brekf_st_slow.mp3"
+ },
+ "ipa: \"/hɔːl/": {
+  "s": "audio/tts/ipa_h_l.mp3",
+  "slow": "audio/tts/ipa_h_l_slow.mp3"
+ },
+ "ipa: \"/həʊm/": {
+  "s": "audio/tts/ipa_h_m.mp3",
+  "slow": "audio/tts/ipa_h_m_slow.mp3"
+ },
+ "ipa: \"/klɑːs/": {
+  "s": "audio/tts/ipa_kl_s.mp3",
+  "slow": "audio/tts/ipa_kl_s_slow.mp3"
+ },
+ "ipa: \"/læb/": {
+  "s": "audio/tts/ipa_l_b.mp3",
+  "slow": "audio/tts/ipa_l_b_slow.mp3"
+ },
+ "ipa: \"/mæθs/": {
+  "s": "audio/tts/ipa_m_s.mp3",
+  "slow": "audio/tts/ipa_m_s_slow.mp3"
+ },
+ "ipa: \"/pleɪ/": {
+  "s": "audio/tts/ipa_ple.mp3",
+  "slow": "audio/tts/ipa_ple_slow.mp3"
+ },
+ "ipa: \"/red/": {
+  "s": "audio/tts/ipa_red.mp3",
+  "slow": "audio/tts/ipa_red_slow.mp3"
+ },
+ "ipa: \"/ruːm/": {
+  "s": "audio/tts/ipa_ru_m.mp3",
+  "slow": "audio/tts/ipa_ru_m_slow.mp3"
+ },
+ "ipa: \"/saɪ/": {
+  "s": "audio/tts/ipa_sa.mp3",
+  "slow": "audio/tts/ipa_sa_slow.mp3"
+ },
+ "ipa: \"/skuːl/": {
+  "s": "audio/tts/ipa_sku_l.mp3",
+  "slow": "audio/tts/ipa_sku_l_slow.mp3"
+ },
+ "ipa: \"/sɒŋ/": {
+  "s": "audio/tts/ipa_s.mp3",
+  "slow": "audio/tts/ipa_s_slow.mp3"
+ },
+ "ipa: \"/sʌm/": {
+  "s": "audio/tts/ipa_s_m.mp3",
+  "slow": "audio/tts/ipa_s_m_slow.mp3"
+ },
+ "ipa: \"/taɪmz/": {
+  "s": "audio/tts/ipa_ta_mz.mp3",
+  "slow": "audio/tts/ipa_ta_mz_slow.mp3"
+ },
+ "ipa: \"/waɪt/": {
+  "s": "audio/tts/ipa_wa_t.mp3",
+  "slow": "audio/tts/ipa_wa_t_slow.mp3"
+ },
+ "ipa: \"/wiːk/": {
+  "s": "audio/tts/ipa_wi_k.mp3",
+  "slow": "audio/tts/ipa_wi_k_slow.mp3"
+ },
+ "ipa: \"/wɜːk/": {
+  "s": "audio/tts/ipa_w_k.mp3",
+  "slow": "audio/tts/ipa_w_k_slow.mp3"
+ },
+ "ipa: \"/ɡet ʌp/": {
+  "s": "audio/tts/ipa_et_p.mp3",
+  "slow": "audio/tts/ipa_et_p_slow.mp3"
+ },
+ "ipa: \"/ɡraʊnd/": {
+  "s": "audio/tts/ipa_ra_nd.mp3",
+  "slow": "audio/tts/ipa_ra_nd_slow.mp3"
+ },
+ "ipa: \"/ɡriːn/": {
+  "s": "audio/tts/ipa_ri_n.mp3",
+  "slow": "audio/tts/ipa_ri_n_slow.mp3"
+ },
+ "ipa: \"/ɡrænd/": {
+  "s": "audio/tts/ipa_r_nd.mp3",
+  "slow": "audio/tts/ipa_r_nd_slow.mp3"
+ },
+ "ipa: \"/ɡrəfi/": {
+  "s": "audio/tts/ipa_r_fi.mp3",
+  "slow": "audio/tts/ipa_r_fi_slow.mp3"
+ },
+ "ipa: \"/ɡəʊ tə bed/": {
+  "s": "audio/tts/ipa_t_bed.mp3",
+  "slow": "audio/tts/ipa_t_bed_slow.mp3"
+ },
+ "ipa: \"/ɡəʊ tə skuːl/": {
+  "s": "audio/tts/ipa_t_sku_l.mp3",
+  "slow": "audio/tts/ipa_t_sku_l_slow.mp3"
+ },
+ "ipa: \"/ɪˈreɪz/": {
+  "s": "audio/tts/ipa_re_z.mp3",
+  "slow": "audio/tts/ipa_re_z_slow.mp3"
+ },
+ "ipa: \"/ʌnˈhæpi/": {
+  "s": "audio/tts/ipa_n_h_pi.mp3",
+  "slow": "audio/tts/ipa_n_h_pi_slow.mp3"
+ },
+ "ipa: \"/ʌnˈkaɪnd/": {
+  "s": "audio/tts/ipa_n_ka_nd.mp3",
+  "slow": "audio/tts/ipa_n_ka_nd_slow.mp3"
+ },
+ "ipa: \"/ˈbjuːtɪfl/": {
+  "s": "audio/tts/ipa_bju_t_fl.mp3",
+  "slow": "audio/tts/ipa_bju_t_fl_slow.mp3"
+ },
+ "ipa: \"/ˈbjuːtɪfli/": {
+  "s": "audio/tts/ipa_bju_t_fli.mp3",
+  "slow": "audio/tts/ipa_bju_t_fli_slow.mp3"
+ },
+ "ipa: \"/ˈbrʌðə/": {
+  "s": "audio/tts/ipa_br.mp3",
+  "slow": "audio/tts/ipa_br_slow.mp3"
+ },
+ "ipa: \"/ˈbɪldə/": {
+  "s": "audio/tts/ipa_b_ld.mp3",
+  "slow": "audio/tts/ipa_b_ld_slow.mp3"
+ },
+ "ipa: \"/ˈbɪldɪŋ/": {
+  "s": "audio/tts/ipa_b_ld.mp3",
+  "slow": "audio/tts/ipa_b_ld_slow.mp3"
+ },
+ "ipa: \"/ˈdaɪnɪŋ/": {
+  "s": "audio/tts/ipa_da_n.mp3",
+  "slow": "audio/tts/ipa_da_n_slow.mp3"
+ },
+ "ipa: \"/ˈdɑːnsə/": {
+  "s": "audio/tts/ipa_d_ns.mp3",
+  "slow": "audio/tts/ipa_d_ns_slow.mp3"
+ },
+ "ipa: \"/ˈdʒiːəʊ/": {
+  "s": "audio/tts/ipa_d_i.mp3",
+  "slow": "audio/tts/ipa_d_i_slow.mp3"
+ },
+ "ipa: \"/ˈfrendli/": {
+  "s": "audio/tts/ipa_frendli.mp3",
+  "slow": "audio/tts/ipa_frendli_slow.mp3"
+ },
+ "ipa: \"/ˈfrendʃɪp/": {
+  "s": "audio/tts/ipa_frend_p.mp3",
+  "slow": "audio/tts/ipa_frend_p_slow.mp3"
+ },
+ "ipa: \"/ˈfɑːðə/": {
+  "s": "audio/tts/ipa_f.mp3",
+  "slow": "audio/tts/ipa_f_slow.mp3"
+ },
+ "ipa: \"/ˈhelpfl/": {
+  "s": "audio/tts/ipa_helpfl.mp3",
+  "slow": "audio/tts/ipa_helpfl_slow.mp3"
+ },
+ "ipa: \"/ˈhelpləs/": {
+  "s": "audio/tts/ipa_helpl_s.mp3",
+  "slow": "audio/tts/ipa_helpl_s_slow.mp3"
+ },
+ "ipa: \"/ˈhɪstri/": {
+  "s": "audio/tts/ipa_h_stri.mp3",
+  "slow": "audio/tts/ipa_h_stri_slow.mp3"
+ },
+ "ipa: \"/ˈjeləʊ/": {
+  "s": "audio/tts/ipa_jel.mp3",
+  "slow": "audio/tts/ipa_jel_slow.mp3"
+ },
+ "ipa: \"/ˈjuːsfl/": {
+  "s": "audio/tts/ipa_ju_sfl.mp3",
+  "slow": "audio/tts/ipa_ju_sfl_slow.mp3"
+ },
+ "ipa: \"/ˈjuːsləs/": {
+  "s": "audio/tts/ipa_ju_sl_s.mp3",
+  "slow": "audio/tts/ipa_ju_sl_s_slow.mp3"
+ },
+ "ipa: \"/ˈjuːzə/": {
+  "s": "audio/tts/ipa_ju_z.mp3",
+  "slow": "audio/tts/ipa_ju_z_slow.mp3"
+ },
+ "ipa: \"/ˈkeəfl/": {
+  "s": "audio/tts/ipa_ke_fl.mp3",
+  "slow": "audio/tts/ipa_ke_fl_slow.mp3"
+ },
+ "ipa: \"/ˈkeəfəli/": {
+  "s": "audio/tts/ipa_ke_f_li.mp3",
+  "slow": "audio/tts/ipa_ke_f_li_slow.mp3"
+ },
+ "ipa: \"/ˈkeələs/": {
+  "s": "audio/tts/ipa_ke_l_s.mp3",
+  "slow": "audio/tts/ipa_ke_l_s_slow.mp3"
+ },
+ "ipa: \"/ˈklɑːsruːm/": {
+  "s": "audio/tts/ipa_kl_sru_m.mp3",
+  "slow": "audio/tts/ipa_kl_sru_m_slow.mp3"
+ },
+ "ipa: \"/ˈkʌləfl/": {
+  "s": "audio/tts/ipa_k_l_fl.mp3",
+  "slow": "audio/tts/ipa_k_l_fl_slow.mp3"
+ },
+ "ipa: \"/ˈkʌləls/": {
+  "s": "audio/tts/ipa_k_l_ls.mp3",
+  "slow": "audio/tts/ipa_k_l_ls_slow.mp3"
+ },
+ "ipa: \"/ˈkʌzn/": {
+  "s": "audio/tts/ipa_k_zn.mp3",
+  "slow": "audio/tts/ipa_k_zn_slow.mp3"
+ },
+ "ipa: \"/ˈlaɪbrəri/": {
+  "s": "audio/tts/ipa_la_br_ri.mp3",
+  "slow": "audio/tts/ipa_la_br_ri_slow.mp3"
+ },
+ "ipa: \"/ˈpeərənts/": {
+  "s": "audio/tts/ipa_pe_r_nts.mp3",
+  "slow": "audio/tts/ipa_pe_r_nts_slow.mp3"
+ },
+ "ipa: \"/ˈpleɪɡraʊnd/": {
+  "s": "audio/tts/ipa_ple_ra_nd.mp3",
+  "slow": "audio/tts/ipa_ple_ra_nd_slow.mp3"
+ },
+ "ipa: \"/ˈriːdə/": {
+  "s": "audio/tts/ipa_ri_d.mp3",
+  "slow": "audio/tts/ipa_ri_d_slow.mp3"
+ },
+ "ipa: \"/ˈriːdɪŋ/": {
+  "s": "audio/tts/ipa_ri_d.mp3",
+  "slow": "audio/tts/ipa_ri_d_slow.mp3"
+ },
+ "ipa: \"/ˈsaɪəns/": {
+  "s": "audio/tts/ipa_sa_ns.mp3",
+  "slow": "audio/tts/ipa_sa_ns_slow.mp3"
+ },
+ "ipa: \"/ˈswɪmə/": {
+  "s": "audio/tts/ipa_sw_m.mp3",
+  "slow": "audio/tts/ipa_sw_m_slow.mp3"
+ },
+ "ipa: \"/ˈswɪmɪŋ/": {
+  "s": "audio/tts/ipa_sw_m.mp3",
+  "slow": "audio/tts/ipa_sw_m_slow.mp3"
+ },
+ "ipa: \"/ˈsɪstə/": {
+  "s": "audio/tts/ipa_s_st.mp3",
+  "slow": "audio/tts/ipa_s_st_slow.mp3"
+ },
+ "ipa: \"/ˈsɪŋə/": {
+  "s": "audio/tts/ipa_s.mp3",
+  "slow": "audio/tts/ipa_s_slow.mp3"
+ },
+ "ipa: \"/ˈsʌbdʒɪkt/": {
+  "s": "audio/tts/ipa_s_bd_kt.mp3",
+  "slow": "audio/tts/ipa_s_bd_kt_slow.mp3"
+ },
+ "ipa: \"/ˈtiːtʃə/": {
+  "s": "audio/tts/ipa_ti_t.mp3",
+  "slow": "audio/tts/ipa_ti_t_slow.mp3"
+ },
+ "ipa: \"/ˈtiːtʃɪŋ/": {
+  "s": "audio/tts/ipa_ti_t.mp3",
+  "slow": "audio/tts/ipa_ti_t_slow.mp3"
+ },
+ "ipa: \"/ˈɡrænfɑːðə/": {
+  "s": "audio/tts/ipa_r_nf.mp3",
+  "slow": "audio/tts/ipa_r_nf_slow.mp3"
+ },
+ "ipa: \"/ˌdɪsəˈɡriː/": {
+  "s": "audio/tts/ipa_d_s_ri.mp3",
+  "slow": "audio/tts/ipa_d_s_ri_slow.mp3"
+ },
+ "ipa: \"/ˌriːˈduː/": {
+  "s": "audio/tts/ipa_ri_du.mp3",
+  "slow": "audio/tts/ipa_ri_du_slow.mp3"
+ },
+ "ipa: \"/ˌriːˈraɪt/": {
+  "s": "audio/tts/ipa_ri_ra_t.mp3",
+  "slow": "audio/tts/ipa_ri_ra_t_slow.mp3"
+ },
+ "is": {
+  "s": "audio/tts/is.mp3",
+  "slow": "audio/tts/is_slow.mp3"
+ },
+ "it": {
+  "s": "audio/tts/it.mp3",
+  "slow": "audio/tts/it_slow.mp3"
+ },
+ "jacket": {
+  "s": "audio/tts/jacket.mp3",
+  "slow": "audio/tts/jacket_slow.mp3"
+ },
+ "jeep": {
+  "s": "audio/tts/jeep.mp3",
+  "slow": "audio/tts/jeep_slow.mp3"
+ },
+ "job": {
+  "s": "audio/tts/job.mp3",
+  "slow": "audio/tts/job_slow.mp3"
+ },
+ "join": {
+  "s": "audio/tts/join.mp3",
+  "slow": "audio/tts/join_slow.mp3"
+ },
+ "juice": {
+  "s": "audio/tts/juice.mp3",
+  "slow": "audio/tts/juice_slow.mp3"
+ },
+ "jump": {
+  "s": "audio/tts/jump.mp3",
+  "slow": "audio/tts/jump_slow.mp3"
+ },
+ "key": {
+  "s": "audio/tts/key.mp3",
+  "slow": "audio/tts/key_slow.mp3"
+ },
+ "kind": {
+  "s": "audio/tts/kind.mp3",
+  "slow": "audio/tts/kind_slow.mp3"
+ },
+ "knee": {
+  "s": "audio/tts/knee.mp3",
+  "slow": "audio/tts/knee_slow.mp3"
+ },
+ "know": {
+  "s": "audio/tts/know.mp3",
+  "slow": "audio/tts/know_slow.mp3"
+ },
+ "lab": {
+  "s": "audio/tts/lab.mp3",
+  "slow": "audio/tts/lab_slow.mp3"
+ },
+ "last name": {
+  "s": "audio/tts/last_name.mp3",
+  "slow": "audio/tts/last_name_slow.mp3"
+ },
+ "late": {
+  "s": "audio/tts/late.mp3",
+  "slow": "audio/tts/late_slow.mp3"
+ },
+ "leaf": {
+  "s": "audio/tts/leaf.mp3",
+  "slow": "audio/tts/leaf_slow.mp3"
+ },
+ "learn": {
+  "s": "audio/tts/learn.mp3",
+  "slow": "audio/tts/learn_slow.mp3"
+ },
+ "leg": {
+  "s": "audio/tts/leg.mp3",
+  "slow": "audio/tts/leg_slow.mp3"
+ },
+ "lesson": {
+  "s": "audio/tts/lesson.mp3",
+  "slow": "audio/tts/lesson_slow.mp3"
+ },
+ "library": {
+  "s": "audio/tts/library.mp3",
+  "slow": "audio/tts/library_slow.mp3"
+ },
+ "light": {
+  "s": "audio/tts/light.mp3",
+  "slow": "audio/tts/light_slow.mp3"
+ },
+ "like": {
+  "s": "audio/tts/like.mp3",
+  "slow": "audio/tts/like_slow.mp3"
+ },
+ "lion": {
+  "s": "audio/tts/lion.mp3",
+  "slow": "audio/tts/lion_slow.mp3"
+ },
+ "listen": {
+  "s": "audio/tts/listen.mp3",
+  "slow": "audio/tts/listen_slow.mp3"
+ },
+ "live": {
+  "s": "audio/tts/live.mp3",
+  "slow": "audio/tts/live_slow.mp3"
+ },
+ "long": {
+  "s": "audio/tts/long.mp3",
+  "slow": "audio/tts/long_slow.mp3"
+ },
+ "look": {
+  "s": "audio/tts/look.mp3",
+  "slow": "audio/tts/look_slow.mp3"
+ },
+ "look after": {
+  "s": "audio/tts/look_after.mp3",
+  "slow": "audio/tts/look_after_slow.mp3"
+ },
+ "lost": {
+  "s": "audio/tts/lost.mp3",
+  "slow": "audio/tts/lost_slow.mp3"
+ },
+ "love": {
+  "s": "audio/tts/love.mp3",
+  "slow": "audio/tts/love_slow.mp3"
+ },
+ "lunch": {
+  "s": "audio/tts/lunch.mp3",
+  "slow": "audio/tts/lunch_slow.mp3"
+ },
+ "man": {
+  "s": "audio/tts/man.mp3",
+  "slow": "audio/tts/man_slow.mp3"
+ },
+ "many": {
+  "s": "audio/tts/many.mp3",
+  "slow": "audio/tts/many_slow.mp3"
+ },
+ "map": {
+  "s": "audio/tts/map.mp3",
+  "slow": "audio/tts/map_slow.mp3"
+ },
+ "match": {
+  "s": "audio/tts/match.mp3",
+  "slow": "audio/tts/match_slow.mp3"
+ },
+ "maths": {
+  "s": "audio/tts/maths.mp3",
+  "slow": "audio/tts/maths_slow.mp3"
+ },
+ "measure": {
+  "s": "audio/tts/measure.mp3",
+  "slow": "audio/tts/measure_slow.mp3"
+ },
+ "meat": {
+  "s": "audio/tts/meat.mp3",
+  "slow": "audio/tts/meat_slow.mp3"
+ },
+ "meet": {
+  "s": "audio/tts/meet.mp3",
+  "slow": "audio/tts/meet_slow.mp3"
+ },
+ "member": {
+  "s": "audio/tts/member.mp3",
+  "slow": "audio/tts/member_slow.mp3"
+ },
+ "milk": {
+  "s": "audio/tts/milk.mp3",
+  "slow": "audio/tts/milk_slow.mp3"
+ },
+ "minute": {
+  "s": "audio/tts/minute.mp3",
+  "slow": "audio/tts/minute_slow.mp3"
+ },
+ "monkey": {
+  "s": "audio/tts/monkey.mp3",
+  "slow": "audio/tts/monkey_slow.mp3"
+ },
+ "month": {
+  "s": "audio/tts/month.mp3",
+  "slow": "audio/tts/month_slow.mp3"
+ },
+ "morning": {
+  "s": "audio/tts/morning.mp3",
+  "slow": "audio/tts/morning_slow.mp3"
+ },
+ "mother": {
+  "s": "audio/tts/mother.mp3",
+  "slow": "audio/tts/mother_slow.mp3"
+ },
+ "mouth": {
+  "s": "audio/tts/mouth.mp3",
+  "slow": "audio/tts/mouth_slow.mp3"
+ },
+ "mum": {
+  "s": "audio/tts/mum.mp3",
+  "slow": "audio/tts/mum_slow.mp3"
+ },
+ "music": {
+  "s": "audio/tts/music.mp3",
+  "slow": "audio/tts/music_slow.mp3"
+ },
+ "music club": {
+  "s": "audio/tts/music_club.mp3",
+  "slow": "audio/tts/music_club_slow.mp3"
+ },
+ "music room": {
+  "s": "audio/tts/music_room.mp3",
+  "slow": "audio/tts/music_room_slow.mp3"
+ },
+ "my": {
+  "s": "audio/tts/my.mp3",
+  "slow": "audio/tts/my_slow.mp3"
+ },
+ "myself": {
+  "s": "audio/tts/myself.mp3",
+  "slow": "audio/tts/myself_slow.mp3"
+ },
+ "name": {
+  "s": "audio/tts/name.mp3",
+  "slow": "audio/tts/name_slow.mp3"
+ },
+ "near": {
+  "s": "audio/tts/near.mp3",
+  "slow": "audio/tts/near_slow.mp3"
+ },
+ "need": {
+  "s": "audio/tts/need.mp3",
+  "slow": "audio/tts/need_slow.mp3"
+ },
+ "needs": {
+  "s": "audio/tts/needs.mp3",
+  "slow": "audio/tts/needs_slow.mp3"
+ },
+ "never": {
+  "s": "audio/tts/never.mp3",
+  "slow": "audio/tts/never_slow.mp3"
+ },
+ "new": {
+  "s": "audio/tts/new.mp3",
+  "slow": "audio/tts/new_slow.mp3"
+ },
+ "next to": {
+  "s": "audio/tts/next_to.mp3",
+  "slow": "audio/tts/next_to_slow.mp3"
+ },
+ "nice": {
+  "s": "audio/tts/nice.mp3",
+  "slow": "audio/tts/nice_slow.mp3"
+ },
+ "night": {
+  "s": "audio/tts/night.mp3",
+  "slow": "audio/tts/night_slow.mp3"
+ },
+ "nine": {
+  "s": "audio/tts/nine.mp3",
+  "slow": "audio/tts/nine_slow.mp3"
+ },
+ "no": {
+  "s": "audio/tts/no.mp3",
+  "slow": "audio/tts/no_slow.mp3"
+ },
+ "noodles": {
+  "s": "audio/tts/noodles.mp3",
+  "slow": "audio/tts/noodles_slow.mp3"
+ },
+ "noon": {
+  "s": "audio/tts/noon.mp3",
+  "slow": "audio/tts/noon_slow.mp3"
+ },
+ "nose": {
+  "s": "audio/tts/nose.mp3",
+  "slow": "audio/tts/nose_slow.mp3"
+ },
+ "note": {
+  "s": "audio/tts/note.mp3",
+  "slow": "audio/tts/note_slow.mp3"
+ },
+ "notebook": {
+  "s": "audio/tts/notebook.mp3",
+  "slow": "audio/tts/notebook_slow.mp3"
+ },
+ "now": {
+  "s": "audio/tts/now.mp3",
+  "slow": "audio/tts/now_slow.mp3"
+ },
+ "number": {
+  "s": "audio/tts/number.mp3",
+  "slow": "audio/tts/number_slow.mp3"
+ },
+ "nurse": {
+  "s": "audio/tts/nurse.mp3",
+  "slow": "audio/tts/nurse_slow.mp3"
+ },
+ "o'clock": {
+  "s": "audio/tts/o_clock.mp3",
+  "slow": "audio/tts/o_clock_slow.mp3"
+ },
+ "office": {
+  "s": "audio/tts/office.mp3",
+  "slow": "audio/tts/office_slow.mp3"
+ },
+ "often": {
+  "s": "audio/tts/often.mp3",
+  "slow": "audio/tts/often_slow.mp3"
+ },
+ "old": {
+  "s": "audio/tts/old.mp3",
+  "slow": "audio/tts/old_slow.mp3"
+ },
+ "on": {
+  "s": "audio/tts/on.mp3",
+  "slow": "audio/tts/on_slow.mp3"
+ },
+ "on the second floor": {
+  "s": "audio/tts/on_the_second_floor.mp3",
+  "slow": "audio/tts/on_the_second_floor_slow.mp3"
+ },
+ "one": {
+  "s": "audio/tts/one.mp3",
+  "slow": "audio/tts/one_slow.mp3"
+ },
+ "orange": {
+  "s": "audio/tts/orange.mp3",
+  "slow": "audio/tts/orange_slow.mp3"
+ },
+ "out": {
+  "s": "audio/tts/out.mp3",
+  "slow": "audio/tts/out_slow.mp3"
+ },
+ "page": {
+  "s": "audio/tts/page.mp3",
+  "slow": "audio/tts/page_slow.mp3"
+ },
+ "paint": {
+  "s": "audio/tts/paint.mp3",
+  "slow": "audio/tts/paint_slow.mp3"
+ },
+ "panda": {
+  "s": "audio/tts/panda.mp3",
+  "slow": "audio/tts/panda_slow.mp3"
+ },
+ "parents": {
+  "s": "audio/tts/parents.mp3",
+  "slow": "audio/tts/parents_slow.mp3"
+ },
+ "park": {
+  "s": "audio/tts/park.mp3",
+  "slow": "audio/tts/park_slow.mp3"
+ },
+ "party": {
+  "s": "audio/tts/party.mp3",
+  "slow": "audio/tts/party_slow.mp3"
+ },
+ "past": {
+  "s": "audio/tts/past.mp3",
+  "slow": "audio/tts/past_slow.mp3"
+ },
+ "pen": {
+  "s": "audio/tts/pen.mp3",
+  "slow": "audio/tts/pen_slow.mp3"
+ },
+ "pencil": {
+  "s": "audio/tts/pencil.mp3",
+  "slow": "audio/tts/pencil_slow.mp3"
+ },
+ "pens": {
+  "s": "audio/tts/pens.mp3",
+  "slow": "audio/tts/pens_slow.mp3"
+ },
+ "people": {
+  "s": "audio/tts/people.mp3",
+  "slow": "audio/tts/people_slow.mp3"
+ },
+ "phone": {
+  "s": "audio/tts/phone.mp3",
+  "slow": "audio/tts/phone_slow.mp3"
+ },
+ "phone number": {
+  "s": "audio/tts/phone_number.mp3",
+  "slow": "audio/tts/phone_number_slow.mp3"
+ },
+ "photo": {
+  "s": "audio/tts/photo.mp3",
+  "slow": "audio/tts/photo_slow.mp3"
+ },
+ "piano": {
+  "s": "audio/tts/piano.mp3",
+  "slow": "audio/tts/piano_slow.mp3"
+ },
+ "picture": {
+  "s": "audio/tts/picture.mp3",
+  "slow": "audio/tts/picture_slow.mp3"
+ },
+ "pig": {
+  "s": "audio/tts/pig.mp3",
+  "slow": "audio/tts/pig_slow.mp3"
+ },
+ "ping-pong": {
+  "s": "audio/tts/ping_pong.mp3",
+  "slow": "audio/tts/ping_pong_slow.mp3"
+ },
+ "pink": {
+  "s": "audio/tts/pink.mp3",
+  "slow": "audio/tts/pink_slow.mp3"
+ },
+ "plane": {
+  "s": "audio/tts/plane.mp3",
+  "slow": "audio/tts/plane_slow.mp3"
+ },
+ "play": {
+  "s": "audio/tts/play.mp3",
+  "slow": "audio/tts/play_slow.mp3"
+ },
+ "play basketball": {
+  "s": "audio/tts/play_basketball.mp3",
+  "slow": "audio/tts/play_basketball_slow.mp3"
+ },
+ "play the guitar": {
+  "s": "audio/tts/play_the_guitar.mp3",
+  "slow": "audio/tts/play_the_guitar_slow.mp3"
+ },
+ "playground": {
+  "s": "audio/tts/playground.mp3",
+  "slow": "audio/tts/playground_slow.mp3"
+ },
+ "please": {
+  "s": "audio/tts/please.mp3",
+  "slow": "audio/tts/please_slow.mp3"
+ },
+ "point": {
+  "s": "audio/tts/point.mp3",
+  "slow": "audio/tts/point_slow.mp3"
+ },
+ "poor": {
+  "s": "audio/tts/poor.mp3",
+  "slow": "audio/tts/poor_slow.mp3"
+ },
+ "practice": {
+  "s": "audio/tts/practice.mp3",
+  "slow": "audio/tts/practice_slow.mp3"
+ },
+ "present": {
+  "s": "audio/tts/present.mp3",
+  "slow": "audio/tts/present_slow.mp3"
+ },
+ "purple": {
+  "s": "audio/tts/purple.mp3",
+  "slow": "audio/tts/purple_slow.mp3"
+ },
+ "put": {
+  "s": "audio/tts/put.mp3",
+  "slow": "audio/tts/put_slow.mp3"
+ },
+ "quarter": {
+  "s": "audio/tts/quarter.mp3",
+  "slow": "audio/tts/quarter_slow.mp3"
+ },
+ "queen": {
+  "s": "audio/tts/queen.mp3",
+  "slow": "audio/tts/queen_slow.mp3"
+ },
+ "question": {
+  "s": "audio/tts/question.mp3",
+  "slow": "audio/tts/question_slow.mp3"
+ },
+ "quick": {
+  "s": "audio/tts/quick.mp3",
+  "slow": "audio/tts/quick_slow.mp3"
+ },
+ "quiet": {
+  "s": "audio/tts/quiet.mp3",
+  "slow": "audio/tts/quiet_slow.mp3"
+ },
+ "quilt": {
+  "s": "audio/tts/quilt.mp3",
+  "slow": "audio/tts/quilt_slow.mp3"
+ },
+ "rabbit": {
+  "s": "audio/tts/rabbit.mp3",
+  "slow": "audio/tts/rabbit_slow.mp3"
+ },
+ "rain": {
+  "s": "audio/tts/rain.mp3",
+  "slow": "audio/tts/rain_slow.mp3"
+ },
+ "rainy": {
+  "s": "audio/tts/rainy.mp3",
+  "slow": "audio/tts/rainy_slow.mp3"
+ },
+ "read": {
+  "s": "audio/tts/read.mp3",
+  "slow": "audio/tts/read_slow.mp3"
+ },
+ "reader": {
+  "s": "audio/tts/reader.mp3",
+  "slow": "audio/tts/reader_slow.mp3"
+ },
+ "reading": {
+  "s": "audio/tts/reading.mp3",
+  "slow": "audio/tts/reading_slow.mp3"
+ },
+ "reading club": {
+  "s": "audio/tts/reading_club.mp3",
+  "slow": "audio/tts/reading_club_slow.mp3"
+ },
+ "really": {
+  "s": "audio/tts/really.mp3",
+  "slow": "audio/tts/really_slow.mp3"
+ },
+ "red": {
+  "s": "audio/tts/red.mp3",
+  "slow": "audio/tts/red_slow.mp3"
+ },
+ "redo": {
+  "s": "audio/tts/redo.mp3",
+  "slow": "audio/tts/redo_slow.mp3"
+ },
+ "rewrite": {
+  "s": "audio/tts/rewrite.mp3",
+  "slow": "audio/tts/rewrite_slow.mp3"
+ },
+ "rice": {
+  "s": "audio/tts/rice.mp3",
+  "slow": "audio/tts/rice_slow.mp3"
+ },
+ "ride a bike": {
+  "s": "audio/tts/ride_a_bike.mp3",
+  "slow": "audio/tts/ride_a_bike_slow.mp3"
+ },
+ "right": {
+  "s": "audio/tts/right.mp3",
+  "slow": "audio/tts/right_slow.mp3"
+ },
+ "room": {
+  "s": "audio/tts/room.mp3",
+  "slow": "audio/tts/room_slow.mp3"
+ },
+ "ruler": {
+  "s": "audio/tts/ruler.mp3",
+  "slow": "audio/tts/ruler_slow.mp3"
+ },
+ "run": {
+  "s": "audio/tts/run.mp3",
+  "slow": "audio/tts/run_slow.mp3"
+ },
+ "same": {
+  "s": "audio/tts/same.mp3",
+  "slow": "audio/tts/same_slow.mp3"
+ },
+ "saw": {
+  "s": "audio/tts/saw.mp3",
+  "slow": "audio/tts/saw_slow.mp3"
+ },
+ "say": {
+  "s": "audio/tts/say.mp3",
+  "slow": "audio/tts/say_slow.mp3"
+ },
+ "school": {
+  "s": "audio/tts/school.mp3",
+  "slow": "audio/tts/school_slow.mp3"
+ },
+ "schoolbag": {
+  "s": "audio/tts/schoolbag.mp3",
+  "slow": "audio/tts/schoolbag_slow.mp3"
+ },
+ "sci": {
+  "s": "audio/tts/sci.mp3",
+  "slow": "audio/tts/sci_slow.mp3"
+ },
+ "science": {
+  "s": "audio/tts/science.mp3",
+  "slow": "audio/tts/science_slow.mp3"
+ },
+ "second": {
+  "s": "audio/tts/second.mp3",
+  "slow": "audio/tts/second_slow.mp3"
+ },
+ "see": {
+  "s": "audio/tts/see.mp3",
+  "slow": "audio/tts/see_slow.mp3"
+ },
+ "seven": {
+  "s": "audio/tts/seven.mp3",
+  "slow": "audio/tts/seven_slow.mp3"
+ },
+ "she": {
+  "s": "audio/tts/she.mp3",
+  "slow": "audio/tts/she_slow.mp3"
+ },
+ "sheep": {
+  "s": "audio/tts/sheep.mp3",
+  "slow": "audio/tts/sheep_slow.mp3"
+ },
+ "ship": {
+  "s": "audio/tts/ship.mp3",
+  "slow": "audio/tts/ship_slow.mp3"
+ },
+ "shirt": {
+  "s": "audio/tts/shirt.mp3",
+  "slow": "audio/tts/shirt_slow.mp3"
+ },
+ "shoes": {
+  "s": "audio/tts/shoes.mp3",
+  "slow": "audio/tts/shoes_slow.mp3"
+ },
+ "shop": {
+  "s": "audio/tts/shop.mp3",
+  "slow": "audio/tts/shop_slow.mp3"
+ },
+ "short": {
+  "s": "audio/tts/short.mp3",
+  "slow": "audio/tts/short_slow.mp3"
+ },
+ "show": {
+  "s": "audio/tts/show.mp3",
+  "slow": "audio/tts/show_slow.mp3"
+ },
+ "shy": {
+  "s": "audio/tts/shy.mp3",
+  "slow": "audio/tts/shy_slow.mp3"
+ },
+ "sing": {
+  "s": "audio/tts/sing.mp3",
+  "slow": "audio/tts/sing_slow.mp3"
+ },
+ "singer": {
+  "s": "audio/tts/singer.mp3",
+  "slow": "audio/tts/singer_slow.mp3"
+ },
+ "sink": {
+  "s": "audio/tts/sink.mp3",
+  "slow": "audio/tts/sink_slow.mp3"
+ },
+ "sister": {
+  "s": "audio/tts/sister.mp3",
+  "slow": "audio/tts/sister_slow.mp3"
+ },
+ "sit": {
+  "s": "audio/tts/sit.mp3",
+  "slow": "audio/tts/sit_slow.mp3"
+ },
+ "sits": {
+  "s": "audio/tts/sits.mp3",
+  "slow": "audio/tts/sits_slow.mp3"
+ },
+ "six": {
+  "s": "audio/tts/six.mp3",
+  "slow": "audio/tts/six_slow.mp3"
+ },
+ "skirt": {
+  "s": "audio/tts/skirt.mp3",
+  "slow": "audio/tts/skirt_slow.mp3"
+ },
+ "sky": {
+  "s": "audio/tts/sky.mp3",
+  "slow": "audio/tts/sky_slow.mp3"
+ },
+ "sleep": {
+  "s": "audio/tts/sleep.mp3",
+  "slow": "audio/tts/sleep_slow.mp3"
+ },
+ "slow": {
+  "s": "audio/tts/slow.mp3",
+  "slow": "audio/tts/slow_slow.mp3"
+ },
+ "small": {
+  "s": "audio/tts/small.mp3",
+  "slow": "audio/tts/small_slow.mp3"
+ },
+ "snake": {
+  "s": "audio/tts/snake.mp3",
+  "slow": "audio/tts/snake_slow.mp3"
+ },
+ "snow": {
+  "s": "audio/tts/snow.mp3",
+  "slow": "audio/tts/snow_slow.mp3"
+ },
+ "so": {
+  "s": "audio/tts/so.mp3",
+  "slow": "audio/tts/so_slow.mp3"
+ },
+ "socks": {
+  "s": "audio/tts/socks.mp3",
+  "slow": "audio/tts/socks_slow.mp3"
+ },
+ "some": {
+  "s": "audio/tts/some.mp3",
+  "slow": "audio/tts/some_slow.mp3"
+ },
+ "sometimes": {
+  "s": "audio/tts/sometimes.mp3",
+  "slow": "audio/tts/sometimes_slow.mp3"
+ },
+ "son": {
+  "s": "audio/tts/son.mp3",
+  "slow": "audio/tts/son_slow.mp3"
+ },
+ "song": {
+  "s": "audio/tts/song.mp3",
+  "slow": "audio/tts/song_slow.mp3"
+ },
+ "sorry": {
+  "s": "audio/tts/sorry.mp3",
+  "slow": "audio/tts/sorry_slow.mp3"
+ },
+ "speak": {
+  "s": "audio/tts/speak.mp3",
+  "slow": "audio/tts/speak_slow.mp3"
+ },
+ "spell": {
+  "s": "audio/tts/spell.mp3",
+  "slow": "audio/tts/spell_slow.mp3"
+ },
+ "sport": {
+  "s": "audio/tts/sport.mp3",
+  "slow": "audio/tts/sport_slow.mp3"
+ },
+ "sports club": {
+  "s": "audio/tts/sports_club.mp3",
+  "slow": "audio/tts/sports_club_slow.mp3"
+ },
+ "spring": {
+  "s": "audio/tts/spring.mp3",
+  "slow": "audio/tts/spring_slow.mp3"
+ },
+ "start": {
+  "s": "audio/tts/start.mp3",
+  "slow": "audio/tts/start_slow.mp3"
+ },
+ "station": {
+  "s": "audio/tts/station.mp3",
+  "slow": "audio/tts/station_slow.mp3"
+ },
+ "story": {
+  "s": "audio/tts/story.mp3",
+  "slow": "audio/tts/story_slow.mp3"
+ },
+ "student": {
+  "s": "audio/tts/student.mp3",
+  "slow": "audio/tts/student_slow.mp3"
+ },
+ "study": {
+  "s": "audio/tts/study.mp3",
+  "slow": "audio/tts/study_slow.mp3"
+ },
+ "subject": {
+  "s": "audio/tts/subject.mp3",
+  "slow": "audio/tts/subject_slow.mp3"
+ },
+ "summer": {
+  "s": "audio/tts/summer.mp3",
+  "slow": "audio/tts/summer_slow.mp3"
+ },
+ "sunny": {
+  "s": "audio/tts/sunny.mp3",
+  "slow": "audio/tts/sunny_slow.mp3"
+ },
+ "supermarket": {
+  "s": "audio/tts/supermarket.mp3",
+  "slow": "audio/tts/supermarket_slow.mp3"
+ },
+ "sure": {
+  "s": "audio/tts/sure.mp3",
+  "slow": "audio/tts/sure_slow.mp3"
+ },
+ "surprise": {
+  "s": "audio/tts/surprise.mp3",
+  "slow": "audio/tts/surprise_slow.mp3"
+ },
+ "sweater": {
+  "s": "audio/tts/sweater.mp3",
+  "slow": "audio/tts/sweater_slow.mp3"
+ },
+ "sweet": {
+  "s": "audio/tts/sweet.mp3",
+  "slow": "audio/tts/sweet_slow.mp3"
+ },
+ "swim": {
+  "s": "audio/tts/swim.mp3",
+  "slow": "audio/tts/swim_slow.mp3"
+ },
+ "swimmer": {
+  "s": "audio/tts/swimmer.mp3",
+  "slow": "audio/tts/swimmer_slow.mp3"
+ },
+ "swimming": {
+  "s": "audio/tts/swimming.mp3",
+  "slow": "audio/tts/swimming_slow.mp3"
+ },
+ "table": {
+  "s": "audio/tts/table.mp3",
+  "slow": "audio/tts/table_slow.mp3"
+ },
+ "talent": {
+  "s": "audio/tts/talent.mp3",
+  "slow": "audio/tts/talent_slow.mp3"
+ },
+ "tall": {
+  "s": "audio/tts/tall.mp3",
+  "slow": "audio/tts/tall_slow.mp3"
+ },
+ "tea": {
+  "s": "audio/tts/tea.mp3",
+  "slow": "audio/tts/tea_slow.mp3"
+ },
+ "teach": {
+  "s": "audio/tts/teach.mp3",
+  "slow": "audio/tts/teach_slow.mp3"
+ },
+ "teacher": {
+  "s": "audio/tts/teacher.mp3",
+  "slow": "audio/tts/teacher_slow.mp3"
+ },
+ "teachers": {
+  "s": "audio/tts/teachers.mp3",
+  "slow": "audio/tts/teachers_slow.mp3"
+ },
+ "teaching": {
+  "s": "audio/tts/teaching.mp3",
+  "slow": "audio/tts/teaching_slow.mp3"
+ },
+ "team": {
+  "s": "audio/tts/team.mp3",
+  "slow": "audio/tts/team_slow.mp3"
+ },
+ "tell": {
+  "s": "audio/tts/tell.mp3",
+  "slow": "audio/tts/tell_slow.mp3"
+ },
+ "tell stories": {
+  "s": "audio/tts/tell_stories.mp3",
+  "slow": "audio/tts/tell_stories_slow.mp3"
+ },
+ "ten": {
+  "s": "audio/tts/ten.mp3",
+  "slow": "audio/tts/ten_slow.mp3"
+ },
+ "term": {
+  "s": "audio/tts/term.mp3",
+  "slow": "audio/tts/term_slow.mp3"
+ },
+ "thank you": {
+  "s": "audio/tts/thank_you.mp3",
+  "slow": "audio/tts/thank_you_slow.mp3"
+ },
+ "thanks": {
+  "s": "audio/tts/thanks.mp3",
+  "slow": "audio/tts/thanks_slow.mp3"
+ },
+ "that": {
+  "s": "audio/tts/that.mp3",
+  "slow": "audio/tts/that_slow.mp3"
+ },
+ "the": {
+  "s": "audio/tts/the.mp3",
+  "slow": "audio/tts/the_slow.mp3"
+ },
+ "then": {
+  "s": "audio/tts/then.mp3",
+  "slow": "audio/tts/then_slow.mp3"
+ },
+ "there": {
+  "s": "audio/tts/there.mp3",
+  "slow": "audio/tts/there_slow.mp3"
+ },
+ "these": {
+  "s": "audio/tts/these.mp3",
+  "slow": "audio/tts/these_slow.mp3"
+ },
+ "thin": {
+  "s": "audio/tts/thin.mp3",
+  "slow": "audio/tts/thin_slow.mp3"
+ },
+ "think": {
+  "s": "audio/tts/think.mp3",
+  "slow": "audio/tts/think_slow.mp3"
+ },
+ "third": {
+  "s": "audio/tts/third.mp3",
+  "slow": "audio/tts/third_slow.mp3"
+ },
+ "thirsty": {
+  "s": "audio/tts/thirsty.mp3",
+  "slow": "audio/tts/thirsty_slow.mp3"
+ },
+ "thirteen": {
+  "s": "audio/tts/thirteen.mp3",
+  "slow": "audio/tts/thirteen_slow.mp3"
+ },
+ "thirty": {
+  "s": "audio/tts/thirty.mp3",
+  "slow": "audio/tts/thirty_slow.mp3"
+ },
+ "this": {
+  "s": "audio/tts/this.mp3",
+  "slow": "audio/tts/this_slow.mp3"
+ },
+ "three": {
+  "s": "audio/tts/three.mp3",
+  "slow": "audio/tts/three_slow.mp3"
+ },
+ "tidy": {
+  "s": "audio/tts/tidy.mp3",
+  "slow": "audio/tts/tidy_slow.mp3"
+ },
+ "tiger": {
+  "s": "audio/tts/tiger.mp3",
+  "slow": "audio/tts/tiger_slow.mp3"
+ },
+ "time": {
+  "s": "audio/tts/time.mp3",
+  "slow": "audio/tts/time_slow.mp3"
+ },
+ "times": {
+  "s": "audio/tts/times.mp3",
+  "slow": "audio/tts/times_slow.mp3"
+ },
+ "timetable": {
+  "s": "audio/tts/timetable.mp3",
+  "slow": "audio/tts/timetable_slow.mp3"
+ },
+ "tired": {
+  "s": "audio/tts/tired.mp3",
+  "slow": "audio/tts/tired_slow.mp3"
+ },
+ "today": {
+  "s": "audio/tts/today.mp3",
+  "slow": "audio/tts/today_slow.mp3"
+ },
+ "together": {
+  "s": "audio/tts/together.mp3",
+  "slow": "audio/tts/together_slow.mp3"
+ },
+ "toilet": {
+  "s": "audio/tts/toilet.mp3",
+  "slow": "audio/tts/toilet_slow.mp3"
+ },
+ "tomorrow": {
+  "s": "audio/tts/tomorrow.mp3",
+  "slow": "audio/tts/tomorrow_slow.mp3"
+ },
+ "too": {
+  "s": "audio/tts/too.mp3",
+  "slow": "audio/tts/too_slow.mp3"
+ },
+ "tour": {
+  "s": "audio/tts/tour.mp3",
+  "slow": "audio/tts/tour_slow.mp3"
+ },
+ "toy": {
+  "s": "audio/tts/toy.mp3",
+  "slow": "audio/tts/toy_slow.mp3"
+ },
+ "train": {
+  "s": "audio/tts/train.mp3",
+  "slow": "audio/tts/train_slow.mp3"
+ },
+ "tree": {
+  "s": "audio/tts/tree.mp3",
+  "slow": "audio/tts/tree_slow.mp3"
+ },
+ "trousers": {
+  "s": "audio/tts/trousers.mp3",
+  "slow": "audio/tts/trousers_slow.mp3"
+ },
+ "try": {
+  "s": "audio/tts/try.mp3",
+  "slow": "audio/tts/try_slow.mp3"
+ },
+ "turn": {
+  "s": "audio/tts/turn.mp3",
+  "slow": "audio/tts/turn_slow.mp3"
+ },
+ "twelve": {
+  "s": "audio/tts/twelve.mp3",
+  "slow": "audio/tts/twelve_slow.mp3"
+ },
+ "twenty": {
+  "s": "audio/tts/twenty.mp3",
+  "slow": "audio/tts/twenty_slow.mp3"
+ },
+ "two": {
+  "s": "audio/tts/two.mp3",
+  "slow": "audio/tts/two_slow.mp3"
+ },
+ "uncle": {
+  "s": "audio/tts/uncle.mp3",
+  "slow": "audio/tts/uncle_slow.mp3"
+ },
+ "under": {
+  "s": "audio/tts/under.mp3",
+  "slow": "audio/tts/under_slow.mp3"
+ },
+ "unhappy": {
+  "s": "audio/tts/unhappy.mp3",
+  "slow": "audio/tts/unhappy_slow.mp3"
+ },
+ "unkind": {
+  "s": "audio/tts/unkind.mp3",
+  "slow": "audio/tts/unkind_slow.mp3"
+ },
+ "use": {
+  "s": "audio/tts/use.mp3",
+  "slow": "audio/tts/use_slow.mp3"
+ },
+ "useful": {
+  "s": "audio/tts/useful.mp3",
+  "slow": "audio/tts/useful_slow.mp3"
+ },
+ "useless": {
+  "s": "audio/tts/useless.mp3",
+  "slow": "audio/tts/useless_slow.mp3"
+ },
+ "user": {
+  "s": "audio/tts/user.mp3",
+  "slow": "audio/tts/user_slow.mp3"
+ },
+ "usually": {
+  "s": "audio/tts/usually.mp3",
+  "slow": "audio/tts/usually_slow.mp3"
+ },
+ "very": {
+  "s": "audio/tts/very.mp3",
+  "slow": "audio/tts/very_slow.mp3"
+ },
+ "vest": {
+  "s": "audio/tts/vest.mp3",
+  "slow": "audio/tts/vest_slow.mp3"
+ },
+ "violin": {
+  "s": "audio/tts/violin.mp3",
+  "slow": "audio/tts/violin_slow.mp3"
+ },
+ "vision": {
+  "s": "audio/tts/vision.mp3",
+  "slow": "audio/tts/vision_slow.mp3"
+ },
+ "volleyball": {
+  "s": "audio/tts/volleyball.mp3",
+  "slow": "audio/tts/volleyball_slow.mp3"
+ },
+ "wait": {
+  "s": "audio/tts/wait.mp3",
+  "slow": "audio/tts/wait_slow.mp3"
+ },
+ "wake up": {
+  "s": "audio/tts/wake_up.mp3",
+  "slow": "audio/tts/wake_up_slow.mp3"
+ },
+ "walk": {
+  "s": "audio/tts/walk.mp3",
+  "slow": "audio/tts/walk_slow.mp3"
+ },
+ "wall": {
+  "s": "audio/tts/wall.mp3",
+  "slow": "audio/tts/wall_slow.mp3"
+ },
+ "want": {
+  "s": "audio/tts/want.mp3",
+  "slow": "audio/tts/want_slow.mp3"
+ },
+ "wash": {
+  "s": "audio/tts/wash.mp3",
+  "slow": "audio/tts/wash_slow.mp3"
+ },
+ "wash face": {
+  "s": "audio/tts/wash_face.mp3",
+  "slow": "audio/tts/wash_face_slow.mp3"
+ },
+ "watch": {
+  "s": "audio/tts/watch.mp3",
+  "slow": "audio/tts/watch_slow.mp3"
+ },
+ "watch TV": {
+  "s": "audio/tts/watch_tv.mp3",
+  "slow": "audio/tts/watch_tv_slow.mp3"
+ },
+ "water": {
+  "s": "audio/tts/water.mp3",
+  "slow": "audio/tts/water_slow.mp3"
+ },
+ "watermelon": {
+  "s": "audio/tts/watermelon.mp3",
+  "slow": "audio/tts/watermelon_slow.mp3"
+ },
+ "we": {
+  "s": "audio/tts/we.mp3",
+  "slow": "audio/tts/we_slow.mp3"
+ },
+ "weather": {
+  "s": "audio/tts/weather.mp3",
+  "slow": "audio/tts/weather_slow.mp3"
+ },
+ "week": {
+  "s": "audio/tts/week.mp3",
+  "slow": "audio/tts/week_slow.mp3"
+ },
+ "weekend": {
+  "s": "audio/tts/weekend.mp3",
+  "slow": "audio/tts/weekend_slow.mp3"
+ },
+ "welcome": {
+  "s": "audio/tts/welcome.mp3",
+  "slow": "audio/tts/welcome_slow.mp3"
+ },
+ "well": {
+  "s": "audio/tts/well.mp3",
+  "slow": "audio/tts/well_slow.mp3"
+ },
+ "west": {
+  "s": "audio/tts/west.mp3",
+  "slow": "audio/tts/west_slow.mp3"
+ },
+ "what": {
+  "s": "audio/tts/what.mp3",
+  "slow": "audio/tts/what_slow.mp3"
+ },
+ "what time": {
+  "s": "audio/tts/what_time.mp3",
+  "slow": "audio/tts/what_time_slow.mp3"
+ },
+ "when": {
+  "s": "audio/tts/when.mp3",
+  "slow": "audio/tts/when_slow.mp3"
+ },
+ "where": {
+  "s": "audio/tts/where.mp3",
+  "slow": "audio/tts/where_slow.mp3"
+ },
+ "white": {
+  "s": "audio/tts/white.mp3",
+  "slow": "audio/tts/white_slow.mp3"
+ },
+ "why": {
+  "s": "audio/tts/why.mp3",
+  "slow": "audio/tts/why_slow.mp3"
+ },
+ "win": {
+  "s": "audio/tts/win.mp3",
+  "slow": "audio/tts/win_slow.mp3"
+ },
+ "window": {
+  "s": "audio/tts/window.mp3",
+  "slow": "audio/tts/window_slow.mp3"
+ },
+ "windy": {
+  "s": "audio/tts/windy.mp3",
+  "slow": "audio/tts/windy_slow.mp3"
+ },
+ "winter": {
+  "s": "audio/tts/winter.mp3",
+  "slow": "audio/tts/winter_slow.mp3"
+ },
+ "wish": {
+  "s": "audio/tts/wish.mp3",
+  "slow": "audio/tts/wish_slow.mp3"
+ },
+ "wonderful": {
+  "s": "audio/tts/wonderful.mp3",
+  "slow": "audio/tts/wonderful_slow.mp3"
+ },
+ "work": {
+  "s": "audio/tts/work.mp3",
+  "slow": "audio/tts/work_slow.mp3"
+ },
+ "worker": {
+  "s": "audio/tts/worker.mp3",
+  "slow": "audio/tts/worker_slow.mp3"
+ },
+ "would like": {
+  "s": "audio/tts/would_like.mp3",
+  "slow": "audio/tts/would_like_slow.mp3"
+ },
+ "write": {
+  "s": "audio/tts/write.mp3",
+  "slow": "audio/tts/write_slow.mp3"
+ },
+ "year": {
+  "s": "audio/tts/year.mp3",
+  "slow": "audio/tts/year_slow.mp3"
+ },
+ "years old": {
+  "s": "audio/tts/years_old.mp3",
+  "slow": "audio/tts/years_old_slow.mp3"
+ },
+ "yellow": {
+  "s": "audio/tts/yellow.mp3",
+  "slow": "audio/tts/yellow_slow.mp3"
+ },
+ "yes": {
+  "s": "audio/tts/yes.mp3",
+  "slow": "audio/tts/yes_slow.mp3"
+ },
+ "yesterday": {
+  "s": "audio/tts/yesterday.mp3",
+  "slow": "audio/tts/yesterday_slow.mp3"
+ },
+ "you": {
+  "s": "audio/tts/you.mp3",
+  "slow": "audio/tts/you_slow.mp3"
+ },
+ "your": {
+  "s": "audio/tts/your.mp3",
+  "slow": "audio/tts/your_slow.mp3"
+ },
+ "zero": {
+  "s": "audio/tts/zero.mp3",
+  "slow": "audio/tts/zero_slow.mp3"
+ },
+ "zh: \"一些": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"上学": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"不友善的": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"不同意": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"不喜欢": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"不快乐的": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"使用者": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"做作业": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"兄弟": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"写、画": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"出生": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"包": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"历史": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"友好的": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"友谊": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"吃早饭": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"吃饭的": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"图书馆": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"地球": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"地理": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"地面": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"大厅": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"姐妹": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"学校": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"学科": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"实验室": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"家": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"小心地": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"小心的": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"工作": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"建筑物": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"建造者": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"房间": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"操场": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"擦掉": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"教学": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"教室": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"数学": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"无助的": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"无色的": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"日子": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"星期": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"有帮助的": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"有用的": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"末尾": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"楼层": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"楼房": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"次": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"歌": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"歌手": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"没用的": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"游泳者": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"游泳（名词）": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"父亲": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"父母": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"玩": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"班级": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"白": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"睡觉": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"知道": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"祖父": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"科学": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"粗心的": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"红": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"绿": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"美丽地": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"美丽的": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"老师": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"舞者": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"色彩丰富的": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"蓝": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"表亲": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"说": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"读者": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"起床": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"重做": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"重写": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"阅读": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"隔一辈的": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"黄": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zh: \"黑": {
+  "s": "audio/tts/zh.mp3",
+  "slow": "audio/tts/zh_slow.mp3"
+ },
+ "zoo": {
+  "s": "audio/tts/zoo.mp3",
+  "slow": "audio/tts/zoo_slow.mp3"
+ },
+ "{ w: \"bag": {
+  "s": "audio/tts/w_bag.mp3",
+  "slow": "audio/tts/w_bag_slow.mp3"
+ },
+ "{ w: \"beautiful": {
+  "s": "audio/tts/w_beautiful.mp3",
+  "slow": "audio/tts/w_beautiful_slow.mp3"
+ },
+ "{ w: \"beautifully": {
+  "s": "audio/tts/w_beautifully.mp3",
+  "slow": "audio/tts/w_beautifully_slow.mp3"
+ },
+ "{ w: \"birth": {
+  "s": "audio/tts/w_birth.mp3",
+  "slow": "audio/tts/w_birth_slow.mp3"
+ },
+ "{ w: \"black": {
+  "s": "audio/tts/w_black.mp3",
+  "slow": "audio/tts/w_black_slow.mp3"
+ },
+ "{ w: \"blue": {
+  "s": "audio/tts/w_blue.mp3",
+  "slow": "audio/tts/w_blue_slow.mp3"
+ },
+ "{ w: \"brother": {
+  "s": "audio/tts/w_brother.mp3",
+  "slow": "audio/tts/w_brother_slow.mp3"
+ },
+ "{ w: \"builder": {
+  "s": "audio/tts/w_builder.mp3",
+  "slow": "audio/tts/w_builder_slow.mp3"
+ },
+ "{ w: \"building": {
+  "s": "audio/tts/w_building.mp3",
+  "slow": "audio/tts/w_building_slow.mp3"
+ },
+ "{ w: \"careful": {
+  "s": "audio/tts/w_careful.mp3",
+  "slow": "audio/tts/w_careful_slow.mp3"
+ },
+ "{ w: \"carefully": {
+  "s": "audio/tts/w_carefully.mp3",
+  "slow": "audio/tts/w_carefully_slow.mp3"
+ },
+ "{ w: \"careless": {
+  "s": "audio/tts/w_careless.mp3",
+  "slow": "audio/tts/w_careless_slow.mp3"
+ },
+ "{ w: \"class": {
+  "s": "audio/tts/w_class.mp3",
+  "slow": "audio/tts/w_class_slow.mp3"
+ },
+ "{ w: \"classroom": {
+  "s": "audio/tts/w_classroom.mp3",
+  "slow": "audio/tts/w_classroom_slow.mp3"
+ },
+ "{ w: \"colourful": {
+  "s": "audio/tts/w_colourful.mp3",
+  "slow": "audio/tts/w_colourful_slow.mp3"
+ },
+ "{ w: \"colourless": {
+  "s": "audio/tts/w_colourless.mp3",
+  "slow": "audio/tts/w_colourless_slow.mp3"
+ },
+ "{ w: \"cousin": {
+  "s": "audio/tts/w_cousin.mp3",
+  "slow": "audio/tts/w_cousin_slow.mp3"
+ },
+ "{ w: \"dancer": {
+  "s": "audio/tts/w_dancer.mp3",
+  "slow": "audio/tts/w_dancer_slow.mp3"
+ },
+ "{ w: \"day": {
+  "s": "audio/tts/w_day.mp3",
+  "slow": "audio/tts/w_day_slow.mp3"
+ },
+ "{ w: \"dict": {
+  "s": "audio/tts/w_dict.mp3",
+  "slow": "audio/tts/w_dict_slow.mp3"
+ },
+ "{ w: \"dining": {
+  "s": "audio/tts/w_dining.mp3",
+  "slow": "audio/tts/w_dining_slow.mp3"
+ },
+ "{ w: \"disagree": {
+  "s": "audio/tts/w_disagree.mp3",
+  "slow": "audio/tts/w_disagree_slow.mp3"
+ },
+ "{ w: \"dislike": {
+  "s": "audio/tts/w_dislike.mp3",
+  "slow": "audio/tts/w_dislike_slow.mp3"
+ },
+ "{ w: \"do homework": {
+  "s": "audio/tts/w_do_homework.mp3",
+  "slow": "audio/tts/w_do_homework_slow.mp3"
+ },
+ "{ w: \"end": {
+  "s": "audio/tts/w_end.mp3",
+  "slow": "audio/tts/w_end_slow.mp3"
+ },
+ "{ w: \"erase": {
+  "s": "audio/tts/w_erase.mp3",
+  "slow": "audio/tts/w_erase_slow.mp3"
+ },
+ "{ w: \"father": {
+  "s": "audio/tts/w_father.mp3",
+  "slow": "audio/tts/w_father_slow.mp3"
+ },
+ "{ w: \"floor": {
+  "s": "audio/tts/w_floor.mp3",
+  "slow": "audio/tts/w_floor_slow.mp3"
+ },
+ "{ w: \"friendly": {
+  "s": "audio/tts/w_friendly.mp3",
+  "slow": "audio/tts/w_friendly_slow.mp3"
+ },
+ "{ w: \"friendship": {
+  "s": "audio/tts/w_friendship.mp3",
+  "slow": "audio/tts/w_friendship_slow.mp3"
+ },
+ "{ w: \"geo": {
+  "s": "audio/tts/w_geo.mp3",
+  "slow": "audio/tts/w_geo_slow.mp3"
+ },
+ "{ w: \"geography": {
+  "s": "audio/tts/w_geography.mp3",
+  "slow": "audio/tts/w_geography_slow.mp3"
+ },
+ "{ w: \"get up": {
+  "s": "audio/tts/w_get_up.mp3",
+  "slow": "audio/tts/w_get_up_slow.mp3"
+ },
+ "{ w: \"go to bed": {
+  "s": "audio/tts/w_go_to_bed.mp3",
+  "slow": "audio/tts/w_go_to_bed_slow.mp3"
+ },
+ "{ w: \"go to school": {
+  "s": "audio/tts/w_go_to_school.mp3",
+  "slow": "audio/tts/w_go_to_school_slow.mp3"
+ },
+ "{ w: \"grand": {
+  "s": "audio/tts/w_grand.mp3",
+  "slow": "audio/tts/w_grand_slow.mp3"
+ },
+ "{ w: \"grandfather": {
+  "s": "audio/tts/w_grandfather.mp3",
+  "slow": "audio/tts/w_grandfather_slow.mp3"
+ },
+ "{ w: \"graphy": {
+  "s": "audio/tts/w_graphy.mp3",
+  "slow": "audio/tts/w_graphy_slow.mp3"
+ },
+ "{ w: \"green": {
+  "s": "audio/tts/w_green.mp3",
+  "slow": "audio/tts/w_green_slow.mp3"
+ },
+ "{ w: \"ground": {
+  "s": "audio/tts/w_ground.mp3",
+  "slow": "audio/tts/w_ground_slow.mp3"
+ },
+ "{ w: \"hall": {
+  "s": "audio/tts/w_hall.mp3",
+  "slow": "audio/tts/w_hall_slow.mp3"
+ },
+ "{ w: \"have breakfast": {
+  "s": "audio/tts/w_have_breakfast.mp3",
+  "slow": "audio/tts/w_have_breakfast_slow.mp3"
+ },
+ "{ w: \"helpful": {
+  "s": "audio/tts/w_helpful.mp3",
+  "slow": "audio/tts/w_helpful_slow.mp3"
+ },
+ "{ w: \"helpless": {
+  "s": "audio/tts/w_helpless.mp3",
+  "slow": "audio/tts/w_helpless_slow.mp3"
+ },
+ "{ w: \"history": {
+  "s": "audio/tts/w_history.mp3",
+  "slow": "audio/tts/w_history_slow.mp3"
+ },
+ "{ w: \"home": {
+  "s": "audio/tts/w_home.mp3",
+  "slow": "audio/tts/w_home_slow.mp3"
+ },
+ "{ w: \"lab": {
+  "s": "audio/tts/w_lab.mp3",
+  "slow": "audio/tts/w_lab_slow.mp3"
+ },
+ "{ w: \"library": {
+  "s": "audio/tts/w_library.mp3",
+  "slow": "audio/tts/w_library_slow.mp3"
+ },
+ "{ w: \"maths": {
+  "s": "audio/tts/w_maths.mp3",
+  "slow": "audio/tts/w_maths_slow.mp3"
+ },
+ "{ w: \"parents": {
+  "s": "audio/tts/w_parents.mp3",
+  "slow": "audio/tts/w_parents_slow.mp3"
+ },
+ "{ w: \"play": {
+  "s": "audio/tts/w_play.mp3",
+  "slow": "audio/tts/w_play_slow.mp3"
+ },
+ "{ w: \"playground": {
+  "s": "audio/tts/w_playground.mp3",
+  "slow": "audio/tts/w_playground_slow.mp3"
+ },
+ "{ w: \"reader": {
+  "s": "audio/tts/w_reader.mp3",
+  "slow": "audio/tts/w_reader_slow.mp3"
+ },
+ "{ w: \"reading": {
+  "s": "audio/tts/w_reading.mp3",
+  "slow": "audio/tts/w_reading_slow.mp3"
+ },
+ "{ w: \"red": {
+  "s": "audio/tts/w_red.mp3",
+  "slow": "audio/tts/w_red_slow.mp3"
+ },
+ "{ w: \"redo": {
+  "s": "audio/tts/w_redo.mp3",
+  "slow": "audio/tts/w_redo_slow.mp3"
+ },
+ "{ w: \"rewrite": {
+  "s": "audio/tts/w_rewrite.mp3",
+  "slow": "audio/tts/w_rewrite_slow.mp3"
+ },
+ "{ w: \"room": {
+  "s": "audio/tts/w_room.mp3",
+  "slow": "audio/tts/w_room_slow.mp3"
+ },
+ "{ w: \"school": {
+  "s": "audio/tts/w_school.mp3",
+  "slow": "audio/tts/w_school_slow.mp3"
+ },
+ "{ w: \"sci": {
+  "s": "audio/tts/w_sci.mp3",
+  "slow": "audio/tts/w_sci_slow.mp3"
+ },
+ "{ w: \"science": {
+  "s": "audio/tts/w_science.mp3",
+  "slow": "audio/tts/w_science_slow.mp3"
+ },
+ "{ w: \"singer": {
+  "s": "audio/tts/w_singer.mp3",
+  "slow": "audio/tts/w_singer_slow.mp3"
+ },
+ "{ w: \"sister": {
+  "s": "audio/tts/w_sister.mp3",
+  "slow": "audio/tts/w_sister_slow.mp3"
+ },
+ "{ w: \"some": {
+  "s": "audio/tts/w_some.mp3",
+  "slow": "audio/tts/w_some_slow.mp3"
+ },
+ "{ w: \"song": {
+  "s": "audio/tts/w_song.mp3",
+  "slow": "audio/tts/w_song_slow.mp3"
+ },
+ "{ w: \"subject": {
+  "s": "audio/tts/w_subject.mp3",
+  "slow": "audio/tts/w_subject_slow.mp3"
+ },
+ "{ w: \"swimmer": {
+  "s": "audio/tts/w_swimmer.mp3",
+  "slow": "audio/tts/w_swimmer_slow.mp3"
+ },
+ "{ w: \"swimming": {
+  "s": "audio/tts/w_swimming.mp3",
+  "slow": "audio/tts/w_swimming_slow.mp3"
+ },
+ "{ w: \"teacher": {
+  "s": "audio/tts/w_teacher.mp3",
+  "slow": "audio/tts/w_teacher_slow.mp3"
+ },
+ "{ w: \"teaching": {
+  "s": "audio/tts/w_teaching.mp3",
+  "slow": "audio/tts/w_teaching_slow.mp3"
+ },
+ "{ w: \"times": {
+  "s": "audio/tts/w_times.mp3",
+  "slow": "audio/tts/w_times_slow.mp3"
+ },
+ "{ w: \"unhappy": {
+  "s": "audio/tts/w_unhappy.mp3",
+  "slow": "audio/tts/w_unhappy_slow.mp3"
+ },
+ "{ w: \"unkind": {
+  "s": "audio/tts/w_unkind.mp3",
+  "slow": "audio/tts/w_unkind_slow.mp3"
+ },
+ "{ w: \"useful": {
+  "s": "audio/tts/w_useful.mp3",
+  "slow": "audio/tts/w_useful_slow.mp3"
+ },
+ "{ w: \"useless": {
+  "s": "audio/tts/w_useless.mp3",
+  "slow": "audio/tts/w_useless_slow.mp3"
+ },
+ "{ w: \"user": {
+  "s": "audio/tts/w_user.mp3",
+  "slow": "audio/tts/w_user_slow.mp3"
+ },
+ "{ w: \"week": {
+  "s": "audio/tts/w_week.mp3",
+  "slow": "audio/tts/w_week_slow.mp3"
+ },
+ "{ w: \"white": {
+  "s": "audio/tts/w_white.mp3",
+  "slow": "audio/tts/w_white_slow.mp3"
+ },
+ "{ w: \"work": {
+  "s": "audio/tts/w_work.mp3",
+  "slow": "audio/tts/w_work_slow.mp3"
+ },
+ "{ w: \"yellow": {
+  "s": "audio/tts/w_yellow.mp3",
+  "slow": "audio/tts/w_yellow_slow.mp3"
+ }
+}
